@@ -1,0 +1,1932 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta name="google-site-verification" content="KEj0lme5t4HN2vZZcJwqyNR8UsFhRLxDfOU-fC8sZl8" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8946360245618631"
+     crossorigin="anonymous"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aetheris — Celestial Numerology & Destiny Oracle</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cinzel, Plus Jakarta Sans & Noto Sans Devanagari for crisp Hindi typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Cinzel', 'Noto Sans Devanagari', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'Noto Sans Devanagari', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#050714',
+            midnight: '#0f1535',
+            indigoDeep: '#15193b',
+            astralGold: '#f5d076',
+            astralViolet: '#a78bfa',
+            astralCyan: '#38bdf8',
+          },
+          animation: {
+            'spin-slow': 'spin 28s linear infinite',
+            'spin-reverse-slow': 'spinReverse 36s linear infinite',
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-glow': 'pulseGlow 4s ease-in-out infinite',
+          },
+          keyframes: {
+            spinReverse: {
+              '0%': { transform: 'rotate(360deg)' },
+              '100%': { transform: 'rotate(0deg)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' },
+            },
+            pulseGlow: {
+              '0%, 100%': { opacity: '0.45', transform: 'scale(1)' },
+              '50%': { opacity: '0.85', transform: 'scale(1.06)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom Glassmorphism & Celestial Effects */
+    body {
+      background: radial-gradient(circle at top center, #0f1535 0%, #050714 70%);
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+
+    html[lang="hi"] body {
+      line-height: 1.65;
+    }
+
+    .glass-card {
+      background: rgba(17, 22, 54, 0.65);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(245, 208, 118, 0.16);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .glass-card-violet {
+      background: rgba(28, 22, 66, 0.65);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(167, 139, 250, 0.25);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #fef08a 0%, #f59e0b 45%, #fde68a 75%, #d97706 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .mystic-btn {
+      background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 50%, #b45309 100%);
+      background-size: 200% 200%;
+      transition: all 0.4s ease;
+      box-shadow: 0 10px 25px -5px rgba(124, 58, 237, 0.5), 0 0 15px rgba(245, 158, 11, 0.25);
+    }
+
+    .mystic-btn:hover {
+      background-position: right center;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px -5px rgba(245, 158, 11, 0.45), 0 0 25px rgba(124, 58, 237, 0.6);
+    }
+
+    /* 3D Flip Card Utilities for Cosmic Oracle Card */
+    .perspective-1000 {
+      perspective: 1000px;
+    }
+    .transform-style-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.75s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+
+    /* Custom Date Input Icon Tint for Dark Theme */
+    input[type="date"]::-webkit-calendar-picker-indicator {
+      filter: invert(0.85) sepia(0.4) saturate(3) hue-rotate(10deg);
+      cursor: pointer;
+    }
+
+    /* Smooth Tab Reveal */
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-reveal {
+      animation: fadeSlideUp 0.5s ease forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans antialiased selection:bg-amber-400/30 selection:text-amber-200">
+
+  <!-- Animated Starfield Background Canvas -->
+  <canvas id="starfieldCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+  <!-- Ambient Nebula Glow Orbs -->
+  <div class="fixed top-[-12%] left-[-8%] w-[420px] h-[420px] rounded-full bg-purple-700/20 blur-[120px] pointer-events-none z-0 animate-pulse-glow"></div>
+  <div class="fixed bottom-[-10%] right-[-5%] w-[460px] h-[460px] rounded-full bg-amber-500/15 blur-[130px] pointer-events-none z-0 animate-pulse-glow"></div>
+
+  <!-- Toast Notification Banner (Replaces alert()) -->
+  <div id="toastNotification" class="fixed top-5 right-5 z-50 transform translate-x-[150%] transition-transform duration-300 max-w-sm">
+    <div class="glass-card rounded-2xl px-4 py-3 flex items-center gap-3 border border-amber-400/40 shadow-2xl">
+      <span id="toastIcon" class="text-amber-400 text-lg">✨</span>
+      <p id="toastMessage" class="text-sm text-slate-100 font-medium">Notification</p>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-6 pt-6 pb-2 flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-3 cursor-pointer" onclick="resetToHome()">
+      <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-amber-500/20 to-purple-500/30 border border-amber-400/40 flex items-center justify-center shadow-lg shadow-amber-500/10">
+        <!-- Celestial Sun/Moon SVG -->
+        <svg class="w-6 h-6 text-amber-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
+      </div>
+      <div>
+        <span id="brandTitle" class="font-serif text-xl sm:text-2xl font-bold tracking-wider gold-gradient-text">AETHERIS</span>
+        <p id="brandSubtitle" class="text-[11px] uppercase tracking-[0.2em] text-slate-400 -mt-1">Celestial & Numerology Oracle</p>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2.5 sm:gap-3">
+      <!-- Sleek Bilingual Pill Switch (English | हिंदी) -->
+      <div class="inline-flex items-center p-1 rounded-full bg-obsidian/90 border border-amber-400/35 shadow-lg shadow-purple-950/40" role="group" aria-label="Language Switcher">
+        <button
+          type="button"
+          id="langBtnEn"
+          onclick="setLanguage('en')"
+          class="px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-300 cursor-pointer bg-gradient-to-r from-amber-400 to-amber-500 text-obsidian shadow-sm"
+        >
+          English
+        </button>
+        <button
+          type="button"
+          id="langBtnHi"
+          onclick="setLanguage('hi')"
+          class="px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-300 cursor-pointer text-slate-300 hover:text-white"
+        >
+          हिंदी
+        </button>
+      </div>
+
+      <button id="headerResetBtn" onclick="resetToHome()" class="hidden text-xs sm:text-sm px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 transition flex items-center gap-1.5 cursor-pointer">
+        <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+        </svg>
+        <span id="headerResetText">Read Another Soul</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="relative z-10 flex-grow w-full max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10 flex flex-col justify-center">
+
+    <!-- ========================================================= -->
+    <!-- SECTION 1: HERO & INPUT FORM VIEW                         -->
+    <!-- ========================================================= -->
+    <section id="inputSection" class="w-full max-w-2xl mx-auto transition-all duration-500">
+      <!-- Sacred Geometry Emblem -->
+      <div class="flex justify-center mb-6">
+        <div class="relative w-24 h-24 flex items-center justify-center">
+          <svg class="absolute inset-0 w-full h-full text-amber-400/30 animate-spin-slow" viewBox="0 0 100 100" fill="none">
+            <circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 3" />
+            <polygon points="50,6 91,73 9,73" stroke="currentColor" stroke-width="0.8" />
+            <polygon points="50,94 91,27 9,27" stroke="currentColor" stroke-width="0.8" />
+          </svg>
+          <svg class="absolute inset-2 w-20 h-20 text-purple-400/40 animate-spin-reverse-slow" viewBox="0 0 100 100" fill="none">
+            <circle cx="50" cy="50" r="38" stroke="currentColor" stroke-width="0.8" />
+            <rect x="23" y="23" width="54" height="54" stroke="currentColor" stroke-width="0.8" />
+          </svg>
+          <div class="w-11 h-11 rounded-full bg-gradient-to-b from-amber-300/20 to-purple-500/20 border border-amber-300/50 flex items-center justify-center shadow-[0_0_25px_rgba(251,191,36,0.35)]">
+            <span class="text-xl text-amber-300">✦</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Title & Subtitle -->
+      <div class="text-center mb-8">
+        <span id="heroTagBadge" class="inline-block px-3.5 py-1 rounded-full text-xs font-medium tracking-widest uppercase bg-purple-500/15 text-purple-300 border border-purple-500/30 mb-3">
+          Pythagorean Numerology • Vedic & Western Astrology
+        </span>
+        <h1 id="heroTitle" class="font-serif text-3xl sm:text-5xl font-bold leading-tight mb-3 text-white">
+          Decode Your <span class="gold-gradient-text">Past, Present</span> & <span class="gold-gradient-text">Future</span>
+        </h1>
+        <p id="heroSubtitle" class="text-slate-300/90 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
+          Enter your full name and birth date to unveil the hidden vibrations shaping your past lessons, your cosmic horizon for 2026–2027, and a tailored blueprint to secure your destiny.
+        </p>
+      </div>
+
+      <!-- Input Form Card -->
+      <div class="glass-card rounded-3xl p-6 sm:p-9 relative overflow-hidden">
+        <!-- Subtle top accent line -->
+        <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-amber-400/70 to-transparent"></div>
+
+        <form id="oracleForm" class="space-y-6" novalidate>
+          <!-- Full Name Input -->
+          <div>
+            <label id="labelFullName" for="fullName" class="block text-xs font-semibold uppercase tracking-wider text-amber-300/90 mb-2">
+              Your Full Name (English or हिंदी)
+            </label>
+            <div class="relative">
+              <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                <svg class="w-5 h-5 text-amber-400/70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                </svg>
+              </div>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="e.g., Aarav Sharma or आरव शर्मा"
+                autocomplete="name"
+                required
+                class="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-obsidian/80 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 focus:ring-2 focus:ring-amber-400/20 transition text-base"
+              />
+            </div>
+            <p id="hintFullName" class="text-[11px] text-slate-400 mt-1.5">Supports both English (A–Z) and Hindi (देवनागरी) scripts to calculate your Soul & Destiny Number.</p>
+          </div>
+
+          <!-- Date of Birth Input -->
+          <div>
+            <label id="labelBirthDate" for="birthDate" class="block text-xs font-semibold uppercase tracking-wider text-amber-300/90 mb-2">
+              Date of Birth
+            </label>
+            <div class="relative">
+              <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+                <svg class="w-5 h-5 text-purple-400/80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <input
+                type="date"
+                id="birthDate"
+                name="birthDate"
+                required
+                max="2026-12-31"
+                min="1920-01-01"
+                class="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-obsidian/80 border border-white/15 text-white focus:outline-none focus:border-purple-400 focus:ring-2 focus:ring-purple-400/20 transition text-base"
+              />
+            </div>
+            <p id="hintBirthDate" class="text-[11px] text-slate-400 mt-1.5">Used to compute your Life Path Number, Zodiac Sign, Element & 2026–2027 Personal Year.</p>
+          </div>
+
+          <!-- Validation Inline Message -->
+          <div id="formError" class="hidden rounded-xl bg-rose-500/15 border border-rose-500/40 px-4 py-3 text-xs sm:text-sm text-rose-200 flex items-center gap-2">
+            <span>⚠️</span>
+            <span id="formErrorText">Please enter a valid name and date of birth.</span>
+          </div>
+
+          <!-- Submit Button -->
+          <button
+            type="submit"
+            class="w-full py-4 px-6 rounded-2xl mystic-btn text-white font-serif font-bold text-base sm:text-lg tracking-wider uppercase flex items-center justify-center gap-3 cursor-pointer"
+          >
+            <span id="submitBtnText">Reveal My Destiny</span>
+            <svg class="w-5 h-5 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </button>
+        </form>
+
+        <!-- Quick Sample Profiles for Instant Exploration -->
+        <div class="mt-6 pt-5 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <span id="samplePromptLabel" class="text-xs text-slate-400">Want a quick preview? Try an archetype:</span>
+          <div class="flex flex-wrap justify-center gap-2">
+            <button type="button" id="sampleBtn1" onclick="fillSampleProfile(1)" class="text-xs px-3 py-1.5 rounded-xl bg-white/5 hover:bg-amber-400/15 border border-white/10 hover:border-amber-400/40 text-slate-300 hover:text-amber-200 transition cursor-pointer">
+              ✦ Maya (Master 11)
+            </button>
+            <button type="button" id="sampleBtn2" onclick="fillSampleProfile(2)" class="text-xs px-3 py-1.5 rounded-xl bg-white/5 hover:bg-purple-400/15 border border-white/10 hover:border-purple-400/40 text-slate-300 hover:text-purple-200 transition cursor-pointer">
+              ✦ आरव शर्मा (सिंह • मूलांक 4)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SECTION 2: MYSTICAL SCANNING / ALIGNMENT ANIMATION        -->
+    <!-- ========================================================= -->
+    <section id="scanningSection" class="hidden w-full max-w-xl mx-auto text-center py-12">
+      <div class="glass-card rounded-3xl p-8 sm:p-12 relative overflow-hidden">
+        <!-- Animated Astral Astrolabe -->
+        <div class="relative w-36 h-36 mx-auto mb-8 flex items-center justify-center">
+          <div class="absolute inset-0 rounded-full border-2 border-dashed border-amber-400/50 animate-spin-slow"></div>
+          <div class="absolute inset-3 rounded-full border border-purple-400/60 animate-spin-reverse-slow"></div>
+          <div class="absolute inset-6 rounded-full border-2 border-amber-300/30 animate-ping"></div>
+          <div class="w-16 h-16 rounded-full bg-gradient-to-tr from-purple-600 to-amber-500 flex items-center justify-center shadow-[0_0_40px_rgba(251,191,36,0.6)]">
+            <span id="scanGlyph" class="font-serif text-2xl font-bold text-white">✦</span>
+          </div>
+        </div>
+
+        <h2 id="scanHeading" class="font-serif text-2xl sm:text-3xl font-bold gold-gradient-text mb-3">
+          Consulting the Celestial Sphere...
+        </h2>
+        <p id="scanStatusText" class="text-slate-300 text-sm sm:text-base mb-6 min-h-[24px]">
+          Aligning natal planetary coordinates...
+        </p>
+
+        <!-- Progress Bar -->
+        <div class="w-full max-w-md mx-auto h-2 bg-obsidian rounded-full overflow-hidden border border-white/10">
+          <div id="scanProgressBar" class="h-full bg-gradient-to-r from-purple-500 via-amber-400 to-amber-300 w-0 transition-all duration-300 rounded-full"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SECTION 3: PERSONALIZED READING DASHBOARD                 -->
+    <!-- ========================================================= -->
+    <section id="resultsSection" class="hidden w-full space-y-6 sm:space-y-8">
+
+      <!-- Top Summary Identity Banner -->
+      <div class="glass-card rounded-3xl p-6 sm:p-8 relative overflow-hidden animate-reveal">
+        <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-purple-500 via-amber-400 to-purple-500"></div>
+        
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span id="badgeZodiac" class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/30">
+                ♈ Aries
+              </span>
+              <span id="badgeElement" class="px-3 py-1 rounded-full text-xs font-semibold bg-purple-500/15 text-purple-300 border border-purple-500/30">
+                🔥 Fire Element
+              </span>
+              <span id="badgePersonalYear" class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                2026 Personal Year: 1
+              </span>
+            </div>
+            <h1 class="font-serif text-2xl sm:text-4xl font-bold text-white mb-1">
+              <span id="soulBlueprintPrefix">Soul Blueprint of</span> <span id="displayUserName" class="gold-gradient-text">Seeker</span>
+            </h1>
+            <p id="displayArchetypeTagline" class="text-slate-300 text-sm sm:text-base">
+              The Visionary Architect • Guided by Mars & Master Number Energy
+            </p>
+          </div>
+
+          <!-- Core 3 Numerology & Astrology Pillars -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-4 shrink-0">
+            <div class="rounded-2xl bg-obsidian/75 border border-amber-400/25 p-3.5 text-center min-w-[96px]">
+              <p id="pillarLabelLifePath" class="text-[10px] uppercase tracking-wider text-slate-400 mb-1">Life Path</p>
+              <p id="statLifePath" class="font-serif text-2xl sm:text-3xl font-bold text-amber-400">7</p>
+              <p id="statLifePathLabel" class="text-[11px] text-slate-300 truncate">The Seeker</p>
+            </div>
+            <div class="rounded-2xl bg-obsidian/75 border border-purple-400/25 p-3.5 text-center min-w-[96px]">
+              <p id="pillarLabelDestiny" class="text-[10px] uppercase tracking-wider text-slate-400 mb-1">Destiny No.</p>
+              <p id="statDestinyNum" class="font-serif text-2xl sm:text-3xl font-bold text-purple-400">3</p>
+              <p id="statDestinyLabel" class="text-[11px] text-slate-300 truncate">Creator</p>
+            </div>
+            <div class="rounded-2xl bg-obsidian/75 border border-sky-400/25 p-3.5 text-center min-w-[96px]">
+              <p id="pillarLabelPlanet" class="text-[10px] uppercase tracking-wider text-slate-400 mb-1">Ruling Planet</p>
+              <p id="statPlanetSymbol" class="font-serif text-2xl sm:text-3xl font-bold text-sky-300">☉</p>
+              <p id="statPlanetName" class="text-[11px] text-slate-300 truncate">Sun</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Present Energy Strip -->
+        <div class="mt-6 pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-start gap-3">
+            <span class="text-amber-400 text-xl mt-0.5">◈</span>
+            <div>
+              <h3 id="presentAuraTitle" class="text-xs font-bold uppercase tracking-wider text-amber-300">Current Present Aura & Alignment</h3>
+              <p id="presentEnergySummary" class="text-sm text-slate-200 leading-relaxed mt-0.5">
+                Loading present energy...
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="copyReadingToClipboard()" class="px-4 py-2.5 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/40 text-amber-200 text-xs sm:text-sm font-medium transition flex items-center gap-2 cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span id="shareBtnText">Share / Copy Reading</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Navigation Tabs -->
+      <div class="flex overflow-x-auto pb-1 gap-2 sm:gap-3 no-scrollbar" role="tablist">
+        <button onclick="switchTab('past')" id="tab-past" role="tab" aria-selected="true" class="tab-btn active-tab flex-1 min-w-[155px] py-3.5 px-4 rounded-2xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2 border cursor-pointer bg-amber-400/20 border-amber-400/60 text-amber-200 shadow-lg shadow-amber-500/10">
+          <span>🕰️</span>
+          <span id="tabLabelPast">Echoes of the Past</span>
+        </button>
+        <button onclick="switchTab('future')" id="tab-future" role="tab" aria-selected="false" class="tab-btn flex-1 min-w-[155px] py-3.5 px-4 rounded-2xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2 border cursor-pointer bg-white/5 border-white/10 text-slate-300 hover:bg-white/10">
+          <span>🔭</span>
+          <span id="tabLabelFuture">Future Horizon</span>
+        </button>
+        <button onclick="switchTab('blueprint')" id="tab-blueprint" role="tab" aria-selected="false" class="tab-btn flex-1 min-w-[175px] py-3.5 px-4 rounded-2xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2 border cursor-pointer bg-white/5 border-white/10 text-slate-300 hover:bg-white/10">
+          <span>🛡️</span>
+          <span id="tabLabelBlueprint">Secure Your Future</span>
+        </button>
+        <button onclick="switchTab('cosmic')" id="tab-cosmic" role="tab" aria-selected="false" class="tab-btn flex-1 min-w-[165px] py-3.5 px-4 rounded-2xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2 border cursor-pointer bg-white/5 border-white/10 text-slate-300 hover:bg-white/10">
+          <span>✨</span>
+          <span id="tabLabelCosmic">Cosmic Alignment</span>
+        </button>
+      </div>
+
+      <!-- Main Grid: Tab Content Area (Left 8 Cols) + Cosmic Oracle Flip Card (Right 4 Cols) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- Left Column: Dynamic Tab Panels -->
+        <div class="lg:col-span-8 space-y-6">
+
+          <!-- TAB 1: ECHOES OF THE PAST -->
+          <div id="panel-past" class="tab-panel glass-card rounded-3xl p-6 sm:p-8 animate-reveal">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-amber-400/15 border border-amber-400/30 flex items-center justify-center text-amber-300 text-lg">
+                🕰️
+              </div>
+              <div>
+                <h2 id="headingPast" class="font-serif text-xl sm:text-2xl font-bold text-white">Echoes of the Past</h2>
+                <p id="subPast" class="text-xs text-slate-400">Karmic foundations, early lessons & hidden strengths forged over time</p>
+              </div>
+            </div>
+
+            <div class="space-y-5">
+              <div class="p-5 rounded-2xl bg-obsidian/60 border border-white/10">
+                <h3 id="titlePastEarly" class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-2">Early Life & Formative Chapters</h3>
+                <p id="pastEarlyLife" class="text-slate-200 text-sm sm:text-base leading-relaxed"></p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="p-5 rounded-2xl bg-obsidian/60 border border-purple-400/20">
+                  <h3 id="titlePastChallenges" class="text-xs font-bold uppercase tracking-wider text-purple-300 mb-2">⚡ Challenges You Overcame</h3>
+                  <p id="pastChallenges" class="text-slate-300 text-sm leading-relaxed"></p>
+                </div>
+                <div class="p-5 rounded-2xl bg-obsidian/60 border border-emerald-400/20">
+                  <h3 id="titlePastStrengths" class="text-xs font-bold uppercase tracking-wider text-emerald-300 mb-2">💎 Inherited Soul Strengths</h3>
+                  <p id="pastStrengths" class="text-slate-300 text-sm leading-relaxed"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: FUTURE HORIZON -->
+          <div id="panel-future" class="tab-panel hidden glass-card rounded-3xl p-6 sm:p-8 animate-reveal">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-purple-500/20 border border-purple-400/30 flex items-center justify-center text-purple-300 text-lg">
+                🔭
+              </div>
+              <div>
+                <h2 id="headingFuture" class="font-serif text-xl sm:text-2xl font-bold text-white">Future Horizon (2026 – 2027)</h2>
+                <p id="subFuture" class="text-xs text-slate-400">Trajectory of opportunities, wealth cycles & emotional fulfillment</p>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-5 rounded-2xl bg-gradient-to-r from-purple-950/60 to-obsidian/80 border border-purple-400/30">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <h3 id="titleFutureCycle" class="text-xs font-bold uppercase tracking-wider text-amber-300">🌟 Personal Year Cycle Forecast</h3>
+                  <span id="futureCycleBadge" class="text-[11px] px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-200 font-medium">Year of Expansion</span>
+                </div>
+                <p id="futureOverview" class="text-slate-200 text-sm sm:text-base leading-relaxed"></p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="p-5 rounded-2xl bg-obsidian/60 border border-amber-400/20">
+                  <h3 id="titleFutureCareer" class="text-xs font-bold uppercase tracking-wider text-amber-300 mb-2">📈 Career & Abundance</h3>
+                  <p id="futureCareer" class="text-slate-300 text-sm leading-relaxed"></p>
+                </div>
+                <div class="p-5 rounded-2xl bg-obsidian/60 border border-pink-400/20">
+                  <h3 id="titleFutureLove" class="text-xs font-bold uppercase tracking-wider text-pink-300 mb-2">💞 Love & Soul Connections</h3>
+                  <p id="futureLove" class="text-slate-300 text-sm leading-relaxed"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: BLUEPRINT TO SECURE YOUR FUTURE -->
+          <div id="panel-blueprint" class="tab-panel hidden glass-card rounded-3xl p-6 sm:p-8 animate-reveal">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/20 border border-emerald-400/30 flex items-center justify-center text-emerald-300 text-lg">
+                🛡️
+              </div>
+              <div>
+                <h2 id="headingBlueprint" class="font-serif text-xl sm:text-2xl font-bold text-white">Blueprint to Secure Your Future</h2>
+                <p id="subBlueprint" class="text-xs text-slate-400">Practical, high-leverage actions aligned with your Life Path & Zodiac Element</p>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <!-- Pillar 1: Wealth & Career -->
+              <div class="p-5 rounded-2xl bg-obsidian/65 border border-amber-400/25 flex gap-4">
+                <div class="w-9 h-9 rounded-xl bg-amber-400/15 text-amber-300 flex items-center justify-center font-serif font-bold shrink-0">I</div>
+                <div>
+                  <h3 id="titleTipWealth" class="text-sm font-bold text-amber-300 mb-1">Career & Financial Security Strategy</h3>
+                  <p id="tipWealth" class="text-slate-200 text-sm leading-relaxed"></p>
+                </div>
+              </div>
+
+              <!-- Pillar 2: Mindset & Daily Habits -->
+              <div class="p-5 rounded-2xl bg-obsidian/65 border border-purple-400/25 flex gap-4">
+                <div class="w-9 h-9 rounded-xl bg-purple-400/15 text-purple-300 flex items-center justify-center font-serif font-bold shrink-0">II</div>
+                <div>
+                  <h3 id="titleTipMindset" class="text-sm font-bold text-purple-300 mb-1">Mindset, Discipline & Energy Protection</h3>
+                  <p id="tipMindset" class="text-slate-200 text-sm leading-relaxed"></p>
+                </div>
+              </div>
+
+              <!-- Pillar 3: Relationships & Network -->
+              <div class="p-5 rounded-2xl bg-obsidian/65 border border-sky-400/25 flex gap-4">
+                <div class="w-9 h-9 rounded-xl bg-sky-400/15 text-sky-300 flex items-center justify-center font-serif font-bold shrink-0">III</div>
+                <div>
+                  <h3 id="titleTipRelationships" class="text-sm font-bold text-sky-300 mb-1">Relationships & Inner Circle Alignment</h3>
+                  <p id="tipRelationships" class="text-slate-200 text-sm leading-relaxed"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 4: COSMIC PROFILE & LUCKY ALIGNMENT -->
+          <div id="panel-cosmic" class="tab-panel hidden glass-card rounded-3xl p-6 sm:p-8 animate-reveal">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-sky-500/20 border border-sky-400/30 flex items-center justify-center text-sky-300 text-lg">
+                ✨
+              </div>
+              <div>
+                <h2 id="headingCosmic" class="font-serif text-xl sm:text-2xl font-bold text-white">Cosmic Profile & Lucky Alignment</h2>
+                <p id="subCosmic" class="text-xs text-slate-400">Harmonic frequencies, power colors, and daily mantra</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-5">
+              <div class="p-4 rounded-2xl bg-obsidian/70 border border-white/10 text-center">
+                <p id="labelLuckyNumbers" class="text-[11px] uppercase tracking-wider text-slate-400 mb-1.5">Lucky Numbers</p>
+                <p id="cosmicLuckyNumbers" class="font-serif text-xl font-bold text-amber-300">1, 7, 10, 19</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-obsidian/70 border border-white/10 text-center">
+                <p id="labelPowerColors" class="text-[11px] uppercase tracking-wider text-slate-400 mb-1.5">Power Colors</p>
+                <p id="cosmicPowerColors" class="font-medium text-sm text-purple-300 mt-1">Royal Gold & Indigo</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-obsidian/70 border border-white/10 text-center">
+                <p id="labelCompatible" class="text-[11px] uppercase tracking-wider text-slate-400 mb-1.5">Harmonious Signs</p>
+                <p id="cosmicCompatible" class="font-medium text-sm text-emerald-300 mt-1">Leo, Sagittarius, Libra</p>
+              </div>
+            </div>
+
+            <!-- Daily Affirmation Box -->
+            <div class="p-6 rounded-2xl bg-gradient-to-br from-amber-500/15 via-purple-500/15 to-obsidian border border-amber-400/35 text-center relative">
+              <span id="labelAffirmation" class="text-[11px] uppercase tracking-[0.2em] text-amber-300 font-semibold block mb-2">Your Sacred Daily Affirmation</span>
+              <blockquote id="cosmicAffirmation" class="font-serif text-lg sm:text-xl italic text-white leading-relaxed">
+                "I trust the architecture of my journey and step boldly into the abundance prepared for me."
+              </blockquote>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Column: Interactive Cosmic Oracle Card Draw -->
+        <div class="lg:col-span-4">
+          <div class="glass-card-violet rounded-3xl p-6 text-center">
+            <span id="oracleBonusBadge" class="inline-block px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest bg-amber-400/15 text-amber-300 border border-amber-400/30 mb-2">
+              Interactive Bonus
+            </span>
+            <h3 id="oracleCardHeading" class="font-serif text-xl font-bold text-white mb-1">Cosmic Oracle Card</h3>
+            <p id="oracleCardSub" class="text-xs text-slate-300 mb-5">Tap the celestial card below to reveal an instant guiding message for your path.</p>
+
+            <!-- 3D Flip Card Container -->
+            <div class="perspective-1000 w-full max-w-[250px] h-[335px] mx-auto cursor-pointer select-none" onclick="toggleOracleCard()">
+              <div id="oracleCardInner" class="relative w-full h-full transform-style-3d">
+                
+                <!-- CARD BACK (Face Down) -->
+                <div class="backface-hidden absolute inset-0 rounded-2xl bg-gradient-to-b from-[#1a133c] via-[#110d29] to-[#1e1545] border-2 border-amber-400/50 p-4 flex flex-col items-center justify-between shadow-[0_15px_35px_rgba(0,0,0,0.7)] group hover:border-amber-300 transition">
+                  <div class="w-full flex justify-between text-amber-400/60 text-xs">
+                    <span>✦</span><span>☽</span><span>✦</span>
+                  </div>
+                  
+                  <!-- Mystical Eye & Star SVG -->
+                  <div class="relative w-28 h-28 flex items-center justify-center">
+                    <div class="absolute inset-0 rounded-full border border-amber-400/30 group-hover:scale-105 transition-transform duration-500"></div>
+                    <div class="absolute inset-2 rounded-full border border-dashed border-purple-400/40"></div>
+                    <svg class="w-14 h-14 text-amber-300 drop-shadow-[0_0_12px_rgba(251,191,36,0.5)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                      <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
+                      <circle cx="12" cy="12" r="3" />
+                      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41" />
+                    </svg>
+                  </div>
+
+                  <div>
+                    <p id="cardBackTapText" class="font-serif text-sm font-bold tracking-widest uppercase gold-gradient-text">Tap to Reveal</p>
+                    <p id="cardBackSubText" class="text-[11px] text-slate-400 mt-0.5">Aetheris Arcana</p>
+                  </div>
+
+                  <div class="w-full flex justify-between text-amber-400/60 text-xs">
+                    <span>✦</span><span>☀</span><span>✦</span>
+                  </div>
+                </div>
+
+                <!-- CARD FRONT (Revealed Message) -->
+                <div class="backface-hidden rotate-y-180 absolute inset-0 rounded-2xl bg-gradient-to-b from-[#23184d] via-[#13102b] to-[#1d1742] border-2 border-amber-300 p-5 flex flex-col items-center justify-between shadow-[0_0_30px_rgba(251,191,36,0.3)]">
+                  <div class="w-full flex items-center justify-between text-xs text-amber-300 font-serif">
+                    <span id="cardNumeral">XVII</span>
+                    <span id="cardArcanaLabel">ARCANA</span>
+                  </div>
+
+                  <div class="my-auto">
+                    <div id="cardSymbol" class="text-4xl mb-3">🌟</div>
+                    <h4 id="cardTitle" class="font-serif text-lg font-bold gold-gradient-text mb-2">The North Star</h4>
+                    <p id="cardMeaning" class="text-xs text-slate-200 leading-relaxed">
+                      A period of sudden clarity arrives. Trust the bold idea you have been hesitating to launch.
+                    </p>
+                  </div>
+
+                  <span id="cardFrontTapHint" class="text-[10px] uppercase tracking-widest text-purple-300 border-t border-white/10 pt-2 w-full">
+                    Tap card to draw again
+                  </span>
+                </div>
+
+              </div>
+            </div>
+
+            <button type="button" id="drawAnotherBtn" onclick="drawNewOracleCard()" class="mt-5 w-full py-2.5 px-4 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-medium text-amber-200 transition cursor-pointer">
+              ↻ Draw Another Guidance Card
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer with Entertainment Disclaimer -->
+  <footer class="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-6 py-6 mt-auto border-t border-white/10 text-center">
+    <p id="footerDisclaimer" class="text-xs text-slate-400 max-w-2xl mx-auto leading-relaxed">
+      ✦ <strong class="text-slate-300">Aetheris Oracle</strong> blends classical Pythagorean numerology with Vedic & Western astrology archetypes. Designed for self-reflection, inspiration, and entertainment purposes. You are always the ultimate architect of your destiny.
+    </p>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- JAVASCRIPT: STARFIELD CANVAS & BILINGUAL ORACLE ENGINE     -->
+  <!-- ========================================================= -->
+  <script>
+    /**
+     * 1. AMBIENT CELESTIAL STARFIELD & SHOOTING STARS CANVAS
+     */
+    (function initStarfield() {
+      const canvas = document.getElementById('starfieldCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      let width = 0;
+      let height = 0;
+      let stars = [];
+      let shootingStars = [];
+
+      function resizeCanvas() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+        createStars();
+      }
+
+      function createStars() {
+        const count = Math.min(Math.floor((width * height) / 7500), 220);
+        stars = [];
+        const colors = ['#ffffff', '#fef08a', '#e9d5ff', '#bae6fd'];
+        for (let i = 0; i < count; i++) {
+          stars.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            radius: Math.random() * 1.5 + 0.3,
+            alpha: Math.random() * 0.8 + 0.2,
+            delta: (Math.random() * 0.015 + 0.004) * (Math.random() < 0.5 ? 1 : -1),
+            color: colors[Math.floor(Math.random() * colors.length)]
+          });
+        }
+      }
+
+      function spawnShootingStar() {
+        if (shootingStars.length < 2 && Math.random() < 0.008) {
+          shootingStars.push({
+            x: Math.random() * width * 0.8,
+            y: Math.random() * height * 0.35,
+            len: Math.random() * 80 + 50,
+            speed: Math.random() * 7 + 6,
+            opacity: 1
+          });
+        }
+      }
+
+      function animateStars() {
+        ctx.clearRect(0, 0, width, height);
+
+        // Draw twinkling stars
+        for (let i = 0; i < stars.length; i++) {
+          const s = stars[i];
+          s.alpha += s.delta;
+          if (s.alpha <= 0.15 || s.alpha >= 0.95) {
+            s.delta = -s.delta;
+          }
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.radius, 0, Math.PI * 2);
+          ctx.fillStyle = s.color;
+          ctx.globalAlpha = s.alpha;
+          ctx.fill();
+        }
+
+        // Draw occasional shooting stars
+        spawnShootingStar();
+        for (let i = shootingStars.length - 1; i >= 0; i--) {
+          const ss = shootingStars[i];
+          ctx.save();
+          const grad = ctx.createLinearGradient(ss.x, ss.y, ss.x - ss.len, ss.y - ss.len * 0.5);
+          grad.addColorStop(0, `rgba(251, 191, 36, ${ss.opacity})`);
+          grad.addColorStop(1, 'rgba(251, 191, 36, 0)');
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.moveTo(ss.x, ss.y);
+          ctx.lineTo(ss.x - ss.len, ss.y - ss.len * 0.5);
+          ctx.stroke();
+          ctx.restore();
+
+          ss.x += ss.speed;
+          ss.y += ss.speed * 0.5;
+          ss.opacity -= 0.018;
+
+          if (ss.opacity <= 0 || ss.x > width + 100 || ss.y > height + 100) {
+            shootingStars.splice(i, 1);
+          }
+        }
+
+        ctx.globalAlpha = 1;
+        requestAnimationFrame(animateStars);
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      window.addEventListener('load', () => {
+        resizeCanvas();
+        animateStars();
+      });
+    })();
+
+    /**
+     * 2. BILINGUAL UI DICTIONARY & NUMEROLOGY / ASTROLOGY DATA (EN + HI)
+     */
+    let currentLang = 'en';
+    let activeUserData = null; // Stores { name, dob } so language switches update active readings immediately
+
+    const UI_STRINGS = {
+      en: {
+        brandTitle: "AETHERIS",
+        brandSubtitle: "Celestial & Numerology Oracle",
+        headerResetText: "Read Another Soul",
+        heroTagBadge: "Pythagorean Numerology • Vedic & Western Astrology",
+        heroTitleHTML: 'Decode Your <span class="gold-gradient-text">Past, Present</span> & <span class="gold-gradient-text">Future</span>',
+        heroSubtitle: "Enter your full name and birth date to unveil the hidden vibrations shaping your past lessons, your cosmic horizon for 2026–2027, and a tailored blueprint to secure your destiny.",
+        labelFullName: "Your Full Name (English or हिंदी)",
+        placeholderFullName: "e.g., Aarav Sharma or आरव शर्मा",
+        hintFullName: "Supports both English (A–Z) and Hindi (देवनागरी) scripts to calculate your Soul & Destiny Number.",
+        labelBirthDate: "Date of Birth",
+        hintBirthDate: "Used to compute your Life Path Number, Zodiac Sign, Element & 2026–2027 Personal Year.",
+        submitBtnText: "Reveal My Destiny",
+        samplePromptLabel: "Want a quick preview? Try an archetype:",
+        sampleBtn1: "✦ Maya Lin (Master 11)",
+        sampleBtn2: "✦ Aarav Sharma (Leo • LP 4)",
+        errInvalidName: "Please enter your full name in English or Hindi so we can decode your name vibration.",
+        errInvalidDob: "Please select your date of birth to align your Zodiac sign and Life Path.",
+        scanHeading: "Consulting the Celestial Sphere...",
+        scanSteps: [
+          "Aligning solar & planetary coordinates for your birth date...",
+          "Decoding sacred name frequencies...",
+          "Synthesizing past karmic echoes & 2026–2027 horizon...",
+          "Your Soul Blueprint is ready."
+        ],
+        soulBlueprintPrefix: "Soul Blueprint of",
+        pillarLabelLifePath: "Life Path",
+        pillarLabelDestiny: "Destiny No.",
+        pillarLabelPlanet: "Ruling Planet",
+        presentAuraTitle: "Current Present Aura & Alignment",
+        shareBtnText: "Share / Copy Reading",
+        tabLabelPast: "Echoes of the Past",
+        tabLabelFuture: "Future Horizon",
+        tabLabelBlueprint: "Secure Your Future",
+        tabLabelCosmic: "Cosmic Alignment",
+        headingPast: "Echoes of the Past",
+        subPast: "Karmic foundations, early lessons & hidden strengths forged over time",
+        titlePastEarly: "Early Life & Formative Chapters",
+        titlePastChallenges: "⚡ Challenges You Overcame",
+        titlePastStrengths: "💎 Inherited Soul Strengths",
+        headingFuture: "Future Horizon (2026 – 2027)",
+        subFuture: "Trajectory of opportunities, wealth cycles & emotional fulfillment",
+        titleFutureCycle: "🌟 Personal Year Cycle Forecast",
+        titleFutureCareer: "📈 Career & Abundance",
+        titleFutureLove: "💞 Love & Soul Connections",
+        headingBlueprint: "Blueprint to Secure Your Future",
+        subBlueprint: "Practical, high-leverage actions aligned with your Life Path & Zodiac Element",
+        titleTipWealth: "Career & Financial Security Strategy",
+        titleTipMindset: "Mindset, Discipline & Energy Protection",
+        titleTipRelationships: "Relationships & Inner Circle Alignment",
+        headingCosmic: "Cosmic Profile & Lucky Alignment",
+        subCosmic: "Harmonic frequencies, power colors, and daily mantra",
+        labelLuckyNumbers: "Lucky Numbers",
+        labelPowerColors: "Power Colors",
+        labelCompatible: "Harmonious Signs",
+        labelAffirmation: "Your Sacred Daily Affirmation",
+        oracleBonusBadge: "Interactive Bonus",
+        oracleCardHeading: "Cosmic Oracle Card",
+        oracleCardSub: "Tap the celestial card below to reveal an instant guiding message for your path.",
+        cardBackTapText: "Tap to Reveal",
+        cardBackSubText: "Aetheris Arcana",
+        cardArcanaLabel: "ARCANA",
+        cardFrontTapHint: "Tap card to draw again",
+        drawAnotherBtn: "↻ Draw Another Guidance Card",
+        footerDisclaimerHTML: '✦ <strong class="text-slate-300">Aetheris Oracle</strong> blends classical Pythagorean numerology with Vedic & Western astrology archetypes. Designed for self-reflection, inspiration, and entertainment purposes. You are always the ultimate architect of your destiny.',
+        toastCopied: "Your celestial reading has been copied to clipboard!",
+        toastCopyFail: "Unable to copy automatically—please select text manually.",
+        toastLangSwitched: "Language switched to English",
+        elementNames: { Fire: "Fire Element", Earth: "Earth Element", Air: "Air Element", Water: "Water Element" },
+        personalYearPrefix: "2026 Personal Year:",
+        yearBadgePrefix: "Year"
+      },
+      hi: {
+        brandTitle: "एथेरिस (AETHERIS)",
+        brandSubtitle: "दिव्य अंकशास्त्र एवं ज्योतिष मार्गदर्शक",
+        headerResetText: "अन्य कुंडली देखें",
+        heroTagBadge: "पाइथागोरस अंकशास्त्र • वैदिक एवं पाश्चात्य ज्योतिष",
+        heroTitleHTML: 'जानें अपना <span class="gold-gradient-text">अतीत, वर्तमान</span> और <span class="gold-gradient-text">भविष्य</span>',
+        heroSubtitle: "अपना पूरा नाम और जन्मतिथि दर्ज करें—जानें आपके अतीत के कर्मिक सबक, 2026–2027 का भविष्य क्षितिज, और अपने भविष्य को सुरक्षित करने के अचूक सूत्र।",
+        labelFullName: "आपका पूरा नाम (हिंदी या English में)",
+        placeholderFullName: "जैसे: आरव शर्मा या Aarav Sharma",
+        hintFullName: "आपके भाग्यांक (Destiny Number) की सटीक गणना के लिए हिंदी (देवनागरी) और अंग्रेजी दोनों लिपियां समर्थित हैं।",
+        labelBirthDate: "जन्म तिथि (Date of Birth)",
+        hintBirthDate: "आपके मूलांक (Life Path), राशि, तत्व और 2026–2027 के व्यक्तिगत वर्ष की गणना के लिए।",
+        submitBtnText: "मेरा भाग्य प्रकट करें",
+        samplePromptLabel: "त्वरित झलक देखना चाहते हैं? उदाहरण चुनें:",
+        sampleBtn1: "✦ माया लिन (मास्टर अंक 11)",
+        sampleBtn2: "✦ आरव शर्मा (सिंह राशि • मूलांक 4)",
+        errInvalidName: "कृपया नाम की ऊर्जा जानने के लिए हिंदी या अंग्रेजी में अपना पूरा नाम दर्ज करें।",
+        errInvalidDob: "कृपया अपनी राशि और मूलांक जानने के लिए जन्म तिथि चुनें।",
+        scanHeading: "ब्रह्मांडीय ग्रह-नक्षत्रों की गणना जारी है...",
+        scanSteps: [
+          "आपकी जन्म तिथि के अनुसार सूर्य और ग्रहों की स्थिति का मिलान...",
+          "आपके नाम की ध्वनि और अंक तरंगों का विश्लेषण...",
+          "अतीत के अनुभवों और 2026–2027 के भविष्य क्षितिज का संकलन...",
+          "आपका दिव्य जीवन खाका (Soul Blueprint) तैयार है।"
+        ],
+        soulBlueprintPrefix: "आत्मिक जीवन खाका —",
+        pillarLabelLifePath: "मूलांक (Life Path)",
+        pillarLabelDestiny: "भाग्यांक (Destiny)",
+        pillarLabelPlanet: "स्वामी ग्रह",
+        presentAuraTitle: "वर्तमान ऊर्जा एवं ग्रह संरेखण",
+        shareBtnText: "फलादेश कॉपी / शेयर करें",
+        tabLabelPast: "अतीत की प्रतिध्वनि",
+        tabLabelFuture: "भविष्य का क्षितिज",
+        tabLabelBlueprint: "भविष्य सुरक्षित करें",
+        tabLabelCosmic: "ब्रह्मांडीय संरेखण",
+        headingPast: "अतीत की प्रतिध्वनि (Echoes of the Past)",
+        subPast: "आपके प्रारंभिक जीवन के सबक, संघर्ष और समय के साथ अर्जित आंतरिक शक्तियां",
+        titlePastEarly: "प्रारंभिक जीवन और निर्माण के अध्याय",
+        titlePastChallenges: "⚡ चुनौतियां जिन पर आपने विजय पाई",
+        titlePastStrengths: "💎 जन्मजात आत्मिक शक्तियां",
+        headingFuture: "भविष्य का क्षितिज (2026 – 2027)",
+        subFuture: "नए अवसरों, आर्थिक समृद्धि और भावनात्मक संतुलन की दिशा",
+        titleFutureCycle: "🌟 व्यक्तिगत वर्ष चक्र भविष्यवाणी",
+        titleFutureCareer: "📈 करियर, व्यापार और समृद्धि",
+        titleFutureLove: "💞 प्रेम, परिवार और आत्मीय संबंध",
+        headingBlueprint: "भविष्य सुरक्षित करने के अचूक सूत्र",
+        subBlueprint: "आपके मूलांक और राशि तत्व के अनुरूप व्यावहारिक और प्रभावशाली उपाय",
+        titleTipWealth: "I. करियर और आर्थिक सुरक्षा रणनीति",
+        titleTipMindset: "II. मानसिक अनुशासन और ऊर्जा संरक्षण",
+        titleTipRelationships: "III. रिश्ते और विश्वासपात्र मंडल का संतुलन",
+        headingCosmic: "ब्रह्मांडीय प्रोफ़ाइल और शुभ संरेखण",
+        subCosmic: "आपके शुभ अंक, ऊर्जावान रंग और दैनिक संकल्प मंत्र",
+        labelLuckyNumbers: "शुभ अंक (Lucky Numbers)",
+        labelPowerColors: "शुभ रंग (Power Colors)",
+        labelCompatible: "मित्र राशियां",
+        labelAffirmation: "आपका दैनिक दिव्य संकल्प मंत्र",
+        oracleBonusBadge: "विशेष मार्गदर्शन",
+        oracleCardHeading: "दिव्य ओरेकल कार्ड",
+        oracleCardSub: "अपने मार्ग के लिए त्वरित दिव्य संदेश देखने के लिए नीचे दिए गए कार्ड पर टैप करें।",
+        cardBackTapText: "कार्ड खोलें",
+        cardBackSubText: "एथेरिस दिव्य संकेत",
+        cardArcanaLabel: "दिव्य संदेश",
+        cardFrontTapHint: "नया कार्ड देखने के लिए टैप करें",
+        drawAnotherBtn: "↻ दूसरा मार्गदर्शन कार्ड निकालें",
+        footerDisclaimerHTML: '✦ <strong class="text-slate-300">एथेरिस ओरेकल (Aetheris)</strong> शास्त्रीय पाइथागोरस अंकशास्त्र और वैदिक-पाश्चात्य ज्योतिष सिद्धांतों का संगम है। यह आत्म-चिंतन और प्रेरणा के लिए निर्मित है—आप स्वयं अपने भाग्य के सर्वश्रेष्ठ निर्माता हैं।',
+        toastCopied: "आपका पूरा फलादेश क्लिपबोर्ड पर कॉपी हो गया है!",
+        toastCopyFail: "स्वचालित रूप से कॉपी नहीं हो सका—कृपया टेक्स्ट मैन्युअल रूप से चुनें।",
+        toastLangSwitched: "भाषा हिंदी में बदल दी गई है",
+        elementNames: { Fire: "अग्नि तत्व", Earth: "पृथ्वी तत्व", Air: "वायु तत्व", Water: "जल तत्व" },
+        personalYearPrefix: "2026 व्यक्तिगत वर्ष:",
+        yearBadgePrefix: "वर्ष"
+      }
+    };
+
+    const LIFE_PATH_DATA = {
+      1: {
+        en: {
+          title: "The Trailblazer",
+          shortTitle: "Trailblazer",
+          tagline: "Independent Pioneer • Driven by Self-Mastery & Originality",
+          pastEarly: "Your early years likely tested your independence early on. You often felt nudged to stand on your own two feet, make bold choices without a safety net, or carve a path different from what family or peers expected.",
+          pastChallenges: "Overcoming self-doubt when stepping into leadership before feeling 'ready,' and learning not to carry every burden in total isolation.",
+          pastStrengths: "Unshakable resilience, pioneering courage, and the rare ability to initiate momentum out of nothing.",
+          futureCareer: "A prime window opens for leadership, launching independent ventures, or taking ownership of high-visibility projects where your original ideas shine.",
+          futureLove: "You attract partners who respect your autonomy. Deeper harmony arrives when you allow vulnerability alongside your natural strength.",
+          tipWealth: "Build multiple income streams tied to your own intellectual property, leadership, or specialized skill—avoid remaining indefinitely in roles that cap your autonomy.",
+          tipMindset: "Channel your fierce drive into one primary 90-day goal at a time rather than scattering energy across five unfinished starts.",
+          tipRelationships: "Practice collaborative listening; sharing the wheel with trusted allies will multiply your success far faster than going solo.",
+          luckyNums: "1, 10, 19, 28",
+          colors: "Solar Gold & Crimson",
+          affirmation: "I lead with clarity, courage, and wisdom, turning bold visions into lasting reality."
+        },
+        hi: {
+          title: "अग्रदूत पथप्रदर्शक (Trailblazer)",
+          shortTitle: "अग्रदूत",
+          tagline: "स्वतंत्र नेतृत्वकर्ता • आत्म-शक्ति और मौलिक विचारों से प्रेरित",
+          pastEarly: "आपके शुरुआती वर्षों ने कम उम्र में ही आपकी आत्मनिर्भरता की परीक्षा ली। आपको अक्सर अपने पैरों पर खुद खड़े होने और दूसरों से अलग अपना रास्ता खुद बनाने की प्रेरणा मिली।",
+          pastChallenges: "पूरी तरह तैयार महसूस करने से पहले नेतृत्व संभालने के संकोच को पार करना, और हर जिम्मेदारी अकेले उठाने की आदत को संतुलित करना।",
+          pastStrengths: "अटूट दृढ़ संकल्प, साहसिक पहल करने की क्षमता और शून्य से नई शुरुआत करने का अद्भुत कौशल।",
+          futureCareer: "नेतृत्व, स्वतंत्र व्यवसाय शुरू करने या उच्च-स्तरीय प्रोजेक्ट्स की कमान संभालने का सुनहरा अवसर बन रहा है, जहां आपके मौलिक विचार चमकेंगे।",
+          futureLove: "आप ऐसे जीवनसाथी को आकर्षित करते हैं जो आपकी स्वतंत्रता का सम्मान करता है। अपनी ताकत के साथ कोमल भावनाएं साझा करने से रिश्ते में गहराई आएगी।",
+          tipWealth: "अपनी विशेषज्ञता, नेतृत्व या बौद्धिक क्षमता से जुड़े आय के एक से अधिक स्रोत बनाएं—ऐसी भूमिकाओं में लंबे समय तक न रुकें जो आपकी प्रगति को सीमित करती हों।",
+          tipMindset: "अपनी प्रबल ऊर्जा को पांच अधूरे कामों में बिखेरने के बजाय एक समय में एक मुख्य 90-दिवसीय लक्ष्य पर केंद्रित करें।",
+          tipRelationships: "सहयोग और धैर्यपूर्वक सुनने का अभ्यास करें; विश्वासपात्र साथियों के साथ मिलकर चलने से सफलता कई गुना तेजी से मिलेगी।",
+          luckyNums: "1, 10, 19, 28",
+          colors: "सूर्य स्वर्ण और सिंदूरी लाल",
+          affirmation: "मैं स्पष्टता, साहस और विवेक के साथ नेतृत्व करता/करती हूं, और अपने संकल्पों को स्थायी सफलता में बदलता/बदलती हूं।"
+        }
+      },
+      2: {
+        en: {
+          title: "The Harmonizer",
+          shortTitle: "Harmonizer",
+          tagline: "Intuitive Diplomat • Guided by Empathy & Quiet Influence",
+          pastEarly: "Growing up, you were deeply observant of unspoken emotions in your environment. You frequently played the peacemaker, absorbing subtle moods and learning how human hearts connect.",
+          pastChallenges: "Setting firm personal boundaries and breaking free from the habit of over-accommodating others at the expense of your own dreams.",
+          pastStrengths: "Emotional intelligence, strategic patience, and an uncanny intuition that reads between the lines.",
+          futureCareer: "Strategic partnerships, mediation, advisory roles, and creative collaborations bring steady prosperity and quiet recognition.",
+          futureLove: "Soul-level emotional reciprocity is highlighted. Past misunderstandings dissolve as authentic, gentle communication takes center stage.",
+          tipWealth: "Put every financial agreement in writing and negotiate your true worth—your diplomatic skill is an asset that deserves premium compensation.",
+          tipMindset: "Protect your morning quiet time; filtering out external emotional noise keeps your intuition razor-sharp.",
+          tipRelationships: "Surround yourself with people who reciprocate your generosity rather than those who only take during crises.",
+          luckyNums: "2, 11, 20, 29",
+          colors: "Moonlit Silver & Pearl Blue",
+          affirmation: "My sensitivity is my superpower; I attract peaceful, balanced, and mutually uplifting alliances."
+        },
+        hi: {
+          title: "सामंजस्य साधक (Harmonizer)",
+          shortTitle: "सामंजस्य साधक",
+          tagline: "अंतर्ज्ञानी कूटनीतिज्ञ • संवेदनशीलता और शांत प्रभाव से संचालित",
+          pastEarly: "बचपन से ही आप अपने आसपास की अनकही भावनाओं को गहराई से समझते आए हैं। आपने अक्सर परिवार और मित्रों के बीच शांतिदूत की भूमिका निभाई है।",
+          pastChallenges: "दूसरों को खुश रखने के चक्कर में अपने सपनों से समझौता करने की आदत छोड़ना और स्पष्ट व्यक्तिगत सीमाएं तय करना।",
+          pastStrengths: "उच्च भावनात्मक बुद्धिमत्ता, रणनीतिक धैर्य और परिस्थितियों को पहले से भांप लेने की तीव्र अंतर्ज्ञान शक्ति।",
+          futureCareer: "रणनीतिक साझेदारी, सलाहकार भूमिकाएं, मध्यस्थता और रचनात्मक सहयोग आपको निरंतर समृद्धि और सम्मान दिलाएंगे।",
+          futureLove: "रिश्तों में सच्ची भावनात्मक समझ और अपनापन बढ़ेगा। पुराने मतभेद सुलझेंगे और मधुर संवाद से प्रेम गहरा होगा।",
+          tipWealth: "हर आर्थिक समझौते को लिखित रूप में रखें और अपनी योग्यता के अनुसार उचित मूल्य मांगें—आपकी संवाद कला एक बहुमूल्य संपत्ति है।",
+          tipMindset: "सुबह के शांत समय को सुरक्षित रखें; बाहरी भावनात्मक शोर से दूर रहने से आपका अंतर्ज्ञान अत्यंत सटीक बना रहता है।",
+          tipRelationships: "ऐसे लोगों से जुड़ें जो आपकी उदारता का सम्मान और प्रतिदान करें, न कि केवल संकट के समय आपकी सहायता लें।",
+          luckyNums: "2, 11, 20, 29",
+          colors: "चांदनी रजत और मोती नीला",
+          affirmation: "मेरी संवेदनशीलता मेरी सबसे बड़ी शक्ति है; मैं अपने जीवन में शांत, संतुलित और सहयोगी संबंधों को आकर्षित करता/करती हूं।"
+        }
+      },
+      3: {
+        en: {
+          title: "The Luminary Creator",
+          shortTitle: "Creator",
+          tagline: "Expressive Catalyst • Blessed with Charisma & Imagination",
+          pastEarly: "Your past was colored by vivid imagination, curiosity, and a longing to express your voice. Whenever your creativity was stifled, you felt restless; whenever you created, you thrived.",
+          pastChallenges: "Transforming scattered brilliance into finished projects and learning not to hide behind humor when deeper emotions needed attention.",
+          pastStrengths: "Magnetic communication, artistic adaptability, and the ability to uplift any room you enter.",
+          futureCareer: "Visibility expands dramatically—writing, speaking, design, media, or client-facing innovation become direct gateways to financial growth.",
+          futureLove: "Playfulness, shared adventures, and intellectual spark rejuvenate your romantic life and deepen emotional joy.",
+          tipWealth: "Monetize your communication or creative output, and automate your savings so spontaneous spending never erodes long-term wealth.",
+          tipMindset: "Adopt a 'finish what you start' ritual—completing even one creative asset a month builds unstoppable compound momentum.",
+          tipRelationships: "Share your honest feelings transparently rather than assuming loved ones always know what lies beneath your cheerful exterior.",
+          luckyNums: "3, 12, 21, 30",
+          colors: "Amethyst Violet & Amber",
+          affirmation: "My voice carries value and inspiration; every idea I nurture blossoms into abundance."
+        },
+        hi: {
+          title: "तेजस्वी सृजनकर्ता (Luminary Creator)",
+          shortTitle: "सृजनकर्ता",
+          tagline: "प्रभावशाली अभिव्यक्ति • आकर्षण और कल्पनाशीलता से संपन्न",
+          pastEarly: "आपका अतीत प्रबल कल्पनाशीलता, जिज्ञासा और अपनी बात व्यक्त करने की चाह से भरा रहा है। जब भी आपकी रचनात्मकता को अवसर मिला, आपने अद्भुत प्रदर्शन किया।",
+          pastChallenges: "बिखरी हुई प्रतिभा को पूर्ण प्रोजेक्ट्स में बदलना, और गहरी भावनाओं को केवल हंसी-मजाक के पीछे न छिपाना।",
+          pastStrengths: "चुंबकीय संवाद शैली, कलात्मक अनुकूलनशीलता और किसी भी वातावरण में सकारात्मक ऊर्जा भर देने की क्षमता।",
+          futureCareer: "आपकी पहचान और लोकप्रियता तेजी से बढ़ेगी—लेखन, वाणी, मीडिया, डिज़ाइन या नवाचार के क्षेत्र से आर्थिक उन्नति के द्वार खुलेंगे।",
+          futureLove: "प्रेम जीवन में नया उत्साह, साझा यात्राएं और बौद्धिक तालमेल खुशियों को कई गुना बढ़ा देगा।",
+          tipWealth: "अपनी संवाद या रचनात्मक कला को आय का माध्यम बनाएं, और बचत को ऑटोमेट करें ताकि आकस्मिक खर्च दीर्घकालिक पूंजी को प्रभावित न करें।",
+          tipMindset: "'जो शुरू करें, उसे पूरा करें' का नियम अपनाएं—हर महीने एक रचनात्मक लक्ष्य पूरा करना आपको अजेय गति देगा।",
+          tipRelationships: "अपने प्रियजनों से अपनी वास्तविक भावनाएं स्पष्ट रूप से साझा करें, ताकि वे आपके मन की गहराई को समझ सकें।",
+          luckyNums: "3, 12, 21, 30",
+          colors: "जामुनी बैंगनी और सुनहरा अंबर",
+          affirmation: "मेरी वाणी और विचारों में प्रेरणा की शक्ति है; मेरा हर सृजनात्मक प्रयास समृद्धि में फलित होता है।"
+        }
+      },
+      4: {
+        en: {
+          title: "The Master Architect",
+          shortTitle: "Architect",
+          tagline: "Grounded Strategist • Builder of Enduring Legacy",
+          pastEarly: "Your earlier chapters taught you the value of grit, responsibility, and earned progress. While others looked for shortcuts, life trained you to build foundations that actually last.",
+          pastChallenges: "Releasing rigid perfectionism and learning that rest is not laziness, but essential maintenance for long-term greatness.",
+          pastStrengths: "Unmatched reliability, systems thinking, and the stamina to turn complex plans into tangible structures.",
+          futureCareer: "Long-term investments, real-world assets, promotions, and operational mastery yield solid, compounding financial security.",
+          futureLove: "Loyalty and devotion deepen. You are entering a season where dependable actions speak louder than grand promises.",
+          tipWealth: "Focus on compounding assets—index investments, property, or scalable business systems—where your natural discipline creates exponential security.",
+          tipMindset: "Schedule intentional spontaneity and creative play each week to prevent burnout from over-responsibility.",
+          tipRelationships: "Express appreciation verbally to loved ones; they feel your loyalty through actions, yet cherish hearing your warmth aloud.",
+          luckyNums: "4, 13, 22, 31",
+          colors: "Emerald Forest & Deep Navy",
+          affirmation: "Every disciplined step I take today builds an unshakable sanctuary of prosperity for tomorrow."
+        },
+        hi: {
+          title: "कुशल शिल्पकार (Master Architect)",
+          shortTitle: "शिल्पकार",
+          tagline: "व्यावहारिक रणनीतिकार • स्थायी विरासत और सुदृढ़ नींव के निर्माता",
+          pastEarly: "आपके शुरुआती जीवन ने आपको परिश्रम, जिम्मेदारी और ईमानदार प्रगति का महत्व सिखाया। जब दूसरे शॉर्टकट ढूंढ रहे थे, तब जीवन ने आपको मजबूत नींव बनाना सिखाया।",
+          pastChallenges: "अत्यधिक पूर्णतावाद (perfectionism) के दबाव को कम करना और यह समझना कि विश्राम आलस्य नहीं, बल्कि दीर्घकालिक सफलता का अनिवार्य हिस्सा है।",
+          pastStrengths: "अद्वितीय विश्वसनीयता, व्यवस्थित सोच और जटिल योजनाओं को ठोस वास्तविकता में बदलने की क्षमता।",
+          futureCareer: "दीर्घकालिक निवेश, संपत्ति निर्माण, पदोन्नति और कार्यकुशलता से आपको ठोस और निरंतर बढ़ने वाली आर्थिक सुरक्षा प्राप्त होगी।",
+          futureLove: "रिश्तों में निष्ठा और विश्वास गहरा होगा। यह समय दिखावटी वादों के बजाय भरोसेमंद कर्मों से प्रेम को मजबूत करने का है।",
+          tipWealth: "चक्रवृद्धि (compounding) संपत्तियों—जैसे सुरक्षित निवेश, प्रॉपर्टी या स्केलेबल व्यापार प्रणाली—पर ध्यान दें, जहां आपका अनुशासन स्थायी सुरक्षा रचेगा।",
+          tipMindset: "अत्यधिक जिम्मेदारी के तनाव से बचने के लिए हर सप्ताह थोड़ा समय रचनात्मक आनंद और विश्राम के लिए निश्चित करें।",
+          tipRelationships: "प्रियजनों के प्रति अपना स्नेह और प्रशंसा शब्दों में भी व्यक्त करें; वे आपके कर्मों से आपका प्यार महसूस करते हैं, पर मधुर शब्द सुनना भी चाहते हैं।",
+          luckyNums: "4, 13, 22, 31",
+          colors: "पन्ना हरा और गहरा नेवी ब्लू",
+          affirmation: "आज उठाया गया मेरा हर अनुशासित कदम मेरे कल के लिए समृद्धि और सुरक्षा का अटूट दुर्ग बनाता है।"
+        }
+      },
+      5: {
+        en: {
+          title: "The Sovereign Explorer",
+          shortTitle: "Explorer",
+          tagline: "Dynamic Catalyst • Master of Adaptation & Freedom",
+          pastEarly: "Change has been your constant teacher. Your past likely included unexpected turns, relocations, or rapid shifts in perspective that taught you how to land on your feet anywhere.",
+          pastChallenges: "Distinguishing true freedom from restlessness, and committing deeply enough to a craft to reap its highest rewards.",
+          pastStrengths: "Fearless adaptability, worldly perspective, and infectious magnetism that draws diverse opportunities.",
+          futureCareer: "Travel, digital ventures, cross-border networking, and fast-evolving industries bring exciting breakthroughs and lucrative pivots.",
+          futureLove: "A breath of fresh air enters your heart—relationships flourish when built on mutual curiosity, honesty, and shared growth.",
+          tipWealth: "Maintain a liquid 'freedom fund' covering 6–12 months of expenses so you can seize bold opportunities without financial anxiety.",
+          tipMindset: "Anchor your dynamic lifestyle with three non-negotiable daily habits (sleep, movement, and focused deep work).",
+          tipRelationships: "Communicate your need for personal space lovingly so partners experience your independence as confidence rather than distance.",
+          luckyNums: "5, 14, 23, 32",
+          colors: "Turquoise & Electric Indigo",
+          affirmation: "I embrace change with grace, anchoring my freedom in wisdom, focus, and vibrant prosperity."
+        },
+        hi: {
+          title: "स्वतंत्र अन्वेषक (Sovereign Explorer)",
+          shortTitle: "अन्वेषक",
+          tagline: "गतिशील उत्प्रेरक • परिवर्तन और स्वतंत्रता के महारथी",
+          pastEarly: "परिवर्तन ही आपका सबसे बड़ा शिक्षक रहा है। आपके अतीत में अप्रत्याशित मोड़, स्थान परिवर्तन या विचारों में तीव्र बदलाव आए, जिन्होंने आपको हर परिस्थिति में संभलना सिखाया।",
+          pastChallenges: "सच्ची स्वतंत्रता और अनावश्यक बेचैनी के बीच अंतर समझना, तथा किसी एक कौशल में गहराई तक टिककर उसका सर्वोच्च फल प्राप्त करना।",
+          pastStrengths: "निडर अनुकूलनशीलता, व्यापक दृष्टिकोण और विविध अवसरों को आकर्षित करने वाला चुंबकीय व्यक्तित्व।",
+          futureCareer: "यात्रा, डिजिटल उद्यम, नए नेटवर्किंग संपर्क और तेजी से बढ़ते उद्योगों से आपको रोमांचक सफलता और लाभकारी अवसर मिलेंगे।",
+          futureLove: "प्रेम जीवन में नई ताजगी आएगी—आपसी जिज्ञासा, ईमानदारी और साथ मिलकर आगे बढ़ने की भावना से रिश्ते खिल उठेंगे।",
+          tipWealth: "6 से 12 महीनों के खर्च के बराबर एक तरल 'आपातकालीन स्वतंत्रता कोष' (liquid fund) बनाए रखें, ताकि आप बिना किसी आर्थिक चिंता के बड़े अवसर अपना सकें।",
+          tipMindset: "अपनी गतिशील दिनचर्या को तीन अटल आदतों (नियमित नींद, व्यायाम और एकाग्र कार्य) से संतुलित रखें।",
+          tipRelationships: "अपनी व्यक्तिगत स्वतंत्रता की आवश्यकता को प्रेमपूर्वक व्यक्त करें, ताकि आपके साथी इसे दूरी नहीं बल्कि आत्मविश्वास के रूप में समझें।",
+          luckyNums: "5, 14, 23, 32",
+          colors: "फिरोजा नीला और चमकीला इंडिगो",
+          affirmation: "मैं हर परिवर्तन को सहजता से स्वीकार करता/करती हूं, और अपनी स्वतंत्रता को विवेक, एकाग्रता और समृद्धि से जोड़ता/जोड़ती हूं।"
+        }
+      },
+      6: {
+        en: {
+          title: "The Guardian Mentor",
+          shortTitle: "Guardian",
+          tagline: "Heart-Centered Leader • Weaver of Beauty & Sanctuary",
+          pastEarly: "From a young age, people naturally turned to you for counsel, comfort, or stability. You learned early how deeply your care impacts the wellbeing of family and community.",
+          pastChallenges: "Letting go of the urge to rescue everyone around you and recognizing that your own needs deserve first-class priority.",
+          pastStrengths: "Magnetic warmth, aesthetic discernment, and natural leadership rooted in integrity and trust.",
+          futureCareer: "Advisory, healing, hospitality, leadership, and community-driven enterprises bring both financial reward and deep fulfillment.",
+          futureLove: "Home, family harmony, and committed partnership enter a golden phase of mutual devotion and warmth.",
+          tipWealth: "Price your services and expertise fairly—never undercharge out of guilt or over-deliver without clear boundaries.",
+          tipMindset: "Ask yourself daily: 'Am I doing this out of genuine joy, or out of obligation?' Choose joy first.",
+          tipRelationships: "Allow others to support and nurture you just as generously as you nurture them.",
+          luckyNums: "6, 15, 24, 33",
+          colors: "Rose Gold & Royal Sapphire",
+          affirmation: "As I honor my own wellbeing first, my abundance and love overflow effortlessly to others."
+        },
+        hi: {
+          title: "संरक्षक मार्गदर्शक (Guardian Mentor)",
+          shortTitle: "संरक्षक",
+          tagline: "हृदय-केंद्रित नेतृत्व • सौंदर्य, परिवार और विश्वास के सूत्रधार",
+          pastEarly: "कम उम्र से ही लोग सलाह, सांत्वना और स्थिरता के लिए स्वाभाविक रूप से आपकी ओर खिंचे चले आते थे। आपने जल्दी समझ लिया कि आपकी देखभाल परिवार और समाज के लिए कितनी महत्वपूर्ण है।",
+          pastChallenges: "हर किसी की समस्या खुद सुलझाने की प्रवृत्ति को छोड़ना और यह स्वीकार करना कि आपकी अपनी खुशियां और आवश्यकताएं भी सर्वोपरि हैं।",
+          pastStrengths: "आत्मीय गर्मजोशी, कलात्मक समझ और सत्यनिष्ठा व विश्वास पर आधारित स्वाभाविक नेतृत्व क्षमता।",
+          futureCareer: "परामर्श, स्वास्थ्य, आतिथ्य, नेतृत्व और जन-कल्याण से जुड़े कार्यों में आपको आर्थिक लाभ और आंतरिक संतोष दोनों प्राप्त होंगे।",
+          futureLove: "घर-परिवार में सुख-शांति बढ़ेगी और जीवनसाथी के साथ समर्पण व प्रेम का स्वर्णिम दौर शुरू होगा।",
+          tipWealth: "अपनी सेवाओं और विशेषज्ञता का उचित मूल्य तय करें—संकोच में आकर कम शुल्क न लें और स्पष्ट सीमाओं के साथ कार्य करें।",
+          tipMindset: "प्रतिदिन स्वयं से पूछें: 'क्या मैं यह कार्य सच्चे आनंद से कर रहा/रही हूं या केवल दबाव में?' हमेशा आंतरिक आनंद को चुनें।",
+          tipRelationships: "जिस उदारता से आप दूसरों की देखभाल करते हैं, उसी सहजता से दूसरों का सहयोग और प्रेम भी स्वीकार करें।",
+          luckyNums: "6, 15, 24, 33",
+          colors: "रोज़ गोल्ड और शाही नीलम",
+          affirmation: "जब मैं स्वयं के कल्याण और सम्मान को प्राथमिकता देता/देती हूं, तो प्रेम और समृद्धि सहज ही मेरे जीवन में प्रवाहित होती है।"
+        }
+      },
+      7: {
+        en: {
+          title: "The Mystic Strategist",
+          shortTitle: "Strategist",
+          tagline: "Truth Seeker • Synthesizer of Wisdom & Intuition",
+          pastEarly: "You always looked beneath the surface of things. Even in youth, you possessed an old-soul curiosity, questioning shallow answers and seeking deeper philosophical or analytical truth.",
+          pastChallenges: "Bridging the gap between solitary contemplation and active worldly engagement without over-analyzing your next move.",
+          pastStrengths: "Penetrating intellect, spiritual intuition, and the ability to spot patterns others completely overlook.",
+          futureCareer: "Research, technology, strategy, specialized consulting, and thought leadership elevate your reputation as an indispensable authority.",
+          futureLove: "Soulful, intellectually stimulating connections thrive. You attract those who honor both your depth and your need for quiet reflection.",
+          tipWealth: "Invest in deep domain mastery—becoming the go-to specialist in a high-value niche secures effortless long-term prosperity.",
+          tipMindset: "Set clear deadlines for research and analysis so insight translates swiftly into decisive real-world action.",
+          tipRelationships: "Share your inner discoveries with trusted confidants instead of retreating into silence when processing emotions.",
+          luckyNums: "7, 16, 25, 34",
+          colors: "Celestial Indigo & Silver",
+          affirmation: "My inner wisdom and sharp intellect align to guide every decision toward truth and abundance."
+        },
+        hi: {
+          title: "रहस्यदर्शी रणनीतिकार (Mystic Strategist)",
+          shortTitle: "रणनीतिकार",
+          tagline: "सत्य अन्वेषी • गहन विवेक और अंतर्ज्ञान के संगम",
+          pastEarly: "आपने हमेशा चीजों की सतह से नीचे छिपे सत्य को देखा है। युवावस्था से ही आपके भीतर एक परिपक्व जिज्ञासा रही है, जो सतही उत्तरों से संतुष्ट नहीं होती।",
+          pastChallenges: "एकांत चिंतन और सक्रिय सांसारिक कर्म के बीच संतुलन बनाना, तथा किसी भी निर्णय से पहले अत्यधिक विश्लेषण से बचना।",
+          pastStrengths: "तीक्ष्ण विश्लेषण बुद्धि, आध्यात्मिक अंतर्ज्ञान और उन सूक्ष्म संकेतों को पहचानने की शक्ति जिन्हें दूसरे अनदेखा कर देते हैं।",
+          futureCareer: "अनुसंधान, तकनीक, रणनीति, विशेष परामर्श और बौद्धिक नेतृत्व के क्षेत्र में आपकी प्रतिष्ठा एक अनिवार्य विशेषज्ञ के रूप में स्थापित होगी।",
+          futureLove: "आत्मिक और बौद्धिक रूप से समृद्ध संबंध प्रगाढ़ होंगे। आप ऐसे साथी को आकर्षित करेंगे जो आपकी गहराई और एकांत दोनों का सम्मान करे।",
+          tipWealth: "किसी उच्च-मूल्य वाले विशेष क्षेत्र (niche) में गहरी महारत हासिल करें—अपने क्षेत्र का शीर्ष विशेषज्ञ बनना आपको दीर्घकालिक आर्थिक निश्चिंतता देगा।",
+          tipMindset: "अध्ययन और विश्लेषण के लिए एक निश्चित समय-सीमा तय करें, ताकि आपकी अंतर्दृष्टि शीघ्र ही निर्णायक कर्म में बदल सके।",
+          tipRelationships: "भावनात्मक उलझन के समय मौन में सिमटने के बजाय अपने विश्वसनीय मित्रों या साथी के साथ अपने विचार साझा करें।",
+          luckyNums: "7, 16, 25, 34",
+          colors: "दिव्य नीला (Indigo) और रजत",
+          affirmation: "मेरा आंतरिक विवेक और तीक्ष्ण बुद्धि एकजुट होकर मेरे हर निर्णय को सत्य और समृद्धि की ओर ले जाते हैं।"
+        }
+      },
+      8: {
+        en: {
+          title: "The Sovereign Alchemist",
+          shortTitle: "Alchemist",
+          tagline: "Executive Powerhouse • Master of Abundance & Impact",
+          pastEarly: "Your past introduced you early to themes of authority, resilience, and the real-world mechanics of success. Setbacks were never defeats—they were training grounds for mastery.",
+          pastChallenges: "Balancing material ambition with inner peace, and transforming past power struggles into ethical, empowering leadership.",
+          pastStrengths: "Executive vision, financial acumen, and remarkable fortitude under high-stakes pressure.",
+          futureCareer: "Major career elevation, wealth expansion, entrepreneurship, and influential alliances converge as your past discipline pays off.",
+          futureLove: "A true power-couple dynamic emerges—relationships thrive on mutual respect, shared ambition, and emotional honesty.",
+          tipWealth: "Diversify into income-producing assets and build a trusted financial/legal advisory circle to protect and scale your wealth.",
+          tipMindset: "Measure success by both net worth and inner serenity; generosity multiplies your karmic and financial momentum.",
+          tipRelationships: "Leave the 'boardroom armor' at the door—tenderness and presence with loved ones are your truest sources of strength.",
+          luckyNums: "8, 17, 26, 44",
+          colors: "Imperial Gold & Obsidian",
+          affirmation: "I command my resources with integrity, wisdom, and generosity, creating lasting prosperity."
+        },
+        hi: {
+          title: "सामर्थ्यवान कीमियागर (Sovereign Alchemist)",
+          shortTitle: "सामर्थ्यवान",
+          tagline: "प्रशासकीय शक्ति • समृद्धि और प्रभाव के अधिपति",
+          pastEarly: "आपके अतीत ने आपको कम उम्र में ही अधिकार, संघर्षशीलता और वास्तविक सफलता के नियमों से परिचित कराया। असफलताएं आपके लिए हार नहीं, बल्कि महारत की पाठशाला थीं।",
+          pastChallenges: "भौतिक महत्वाकांक्षा और आंतरिक शांति के बीच संतुलन बनाना, तथा पुराने संघर्षों को नैतिक और सशक्त नेतृत्व में बदलना।",
+          pastStrengths: "दूरदर्शी प्रबंधन क्षमता, वित्तीय सूझबूझ और कठिन दबाव में भी अडिग रहने का असाधारण साहस।",
+          futureCareer: "करियर में बड़ी पदोन्नति, धन विस्तार, उद्यमिता और प्रभावशाली गठबंधनों का योग बन रहा है—आपका पुराना अनुशासन अब फल देगा।",
+          futureLove: "रिश्तों में एक सशक्त और सम्मानजनक साझेदारी उभरेगी, जो आपसी सम्मान, साझा लक्ष्यों और भावनात्मक ईमानदारी पर टिकी होगी।",
+          tipWealth: "आय उत्पन्न करने वाली संपत्तियों में विविध निवेश करें और अपनी पूंजी की सुरक्षा व विस्तार के लिए योग्य वित्तीय सलाहकारों का मंडल बनाएं।",
+          tipMindset: "सफलता को केवल धन से नहीं बल्कि मानसिक शांति से भी मापें; उदारता और दान आपके सौभाग्य को कई गुना बढ़ाते हैं।",
+          tipRelationships: "घर की दहलीज पर कार्यक्षेत्र का तनाव छोड़ दें—प्रियजनों के साथ कोमलता और समय बिताना ही आपकी असली ताकत है।",
+          luckyNums: "8, 17, 26, 44",
+          colors: "शाही स्वर्ण और गहरा काला (Obsidian)",
+          affirmation: "मैं सत्यनिष्ठा, विवेक और उदारता के साथ अपने संसाधनों का संचालन करता/करती हूं, जिससे स्थायी समृद्धि का निर्माण होता है।"
+        }
+      },
+      9: {
+        en: {
+          title: "The Humanitarian Sage",
+          shortTitle: "Sage",
+          tagline: "Compassionate Visionary • Bridge to Higher Consciousness",
+          pastEarly: "Your journey has carried a wide, soulful perspective. You often outgrew environments quickly, learning early lessons in forgiveness, resilience, and universal empathy.",
+          pastChallenges: "Releasing past chapters without lingering nostalgia and ensuring healthy boundaries so compassion never turns into exhaustion.",
+          pastStrengths: "Broad vision, magnetic wisdom, and the capacity to inspire collective transformation.",
+          futureCareer: "Global reach, creative mastery, education, philanthropy, and visionary leadership open doors you once only imagined.",
+          futureLove: "Karmic closure clears space for a deeply compassionate, spiritually aligned partnership free from old baggage.",
+          tipWealth: "Align your income with mission-driven, scalable work—when your work uplifts many people, abundance flows naturally.",
+          tipMindset: "Practice conscious release: declutter outdated commitments and habits to make room for the next major cycle.",
+          tipRelationships: "Choose connections rooted in mutual growth rather than trying to rescue people unwilling to help themselves.",
+          luckyNums: "9, 18, 27, 36",
+          colors: "Cosmic Ruby & Starlight Gold",
+          affirmation: "I release all that no longer serves my highest good and welcome limitless grace and abundance."
+        },
+        hi: {
+          title: "लोककल्याणकारी ऋषि (Humanitarian Sage)",
+          shortTitle: "मनीषी",
+          tagline: "करुणामय दूरदर्शी • उच्च चेतना और उदारता के संवाहक",
+          pastEarly: "आपकी जीवन यात्रा प्रारंभ से ही विशाल और आध्यात्मिक दृष्टिकोण लिए रही है। आपने कई परिस्थितियों से जल्दी ऊपर उठकर क्षमा, सहनशीलता और करुणा के गहरे पाठ सीखे।",
+          pastChallenges: "बीते अध्यायों की यादों को सहजता से विदा देना और स्वस्थ सीमाएं बनाना ताकि आपकी करुणा थकान में न बदले।",
+          pastStrengths: "विशाल दृष्टिकोण, आकर्षक विवेक और समाज व लोगों में सकारात्मक परिवर्तन लाने की प्रेरणादायक क्षमता।",
+          futureCareer: "वैश्विक संपर्क, रचनात्मक महारत, शिक्षा, समाजसेवा और दूरदर्शी नेतृत्व से ऐसे अवसर खुलेंगे जिनकी आपने कल्पना की थी।",
+          futureLove: "पुराने कर्मिक बोझ समाप्त होकर एक ऐसे आत्मीय और करुणामय संबंध के लिए स्थान बनेगा जो आत्मिक शांति देगा।",
+          tipWealth: "अपनी आय को ऐसे उद्देश्यपूर्ण और व्यापक कार्यों से जोड़ें जो अधिक लोगों का भला करें—जब आपका कार्य दूसरों को ऊपर उठाता है, तो समृद्धि स्वतः आती है।",
+          tipMindset: "सचेत त्याग का अभ्यास करें: पुराने अनुपयोगी संकल्पों और आदतों को छोड़ें ताकि नए स्वर्णिम चक्र के लिए स्थान बने।",
+          tipRelationships: "ऐसे संबंध चुनें जो आपसी विकास पर आधारित हों, न कि ऐसे लोगों को बचाने में ऊर्जा लगाएं जो स्वयं बदलना नहीं चाहते।",
+          luckyNums: "9, 18, 27, 36",
+          colors: "माणिक्य लाल और नक्षत्र स्वर्ण",
+          affirmation: "मैं उन सभी चीजों को सहजता से मुक्त करता/करती हूं जो मेरे सर्वोच्च हित में नहीं हैं, और असीम कृपा व समृद्धि का स्वागत करता/करती हूं।"
+        }
+      },
+      11: {
+        en: {
+          title: "The Master Illuminator",
+          shortTitle: "Master 11",
+          tagline: "High-Voltage Visionary • Channel of Intuition & Inspiration",
+          pastEarly: "Carrying Master Number 11 meant feeling heightened sensitivity and vivid intuition from childhood. You often sensed truths before having words for them, sometimes feeling 'wired differently' than peers.",
+          pastChallenges: "Grounding intense nervous energy and trusting your extraordinary vision even when others couldn't see it yet.",
+          pastStrengths: "Prophetic intuition, magnetic inspiration, and the power to awaken potential in everyone around you.",
+          futureCareer: "Breakthrough recognition in creative, technological, healing, or visionary leadership fields arrives as your ideas hit mainstream readiness.",
+          futureLove: "A deeply spiritual, telepathic bond flourishes when you stay grounded in clear, everyday communication.",
+          tipWealth: "Partner your visionary ideas with practical operators or structured systems so brilliance translates reliably into financial wealth.",
+          tipMindset: "Daily grounding rituals—walking in nature, breathwork, and digital detoxes—keep your high-frequency nervous system balanced.",
+          tipRelationships: "Stay anchored in reality during emotional waves; express your needs simply and directly.",
+          luckyNums: "11, 2, 22, 29",
+          colors: "Iridescent White & Violet Gold",
+          affirmation: "I ground my highest intuition into practical, radiant action that prospers myself and the world."
+        },
+        hi: {
+          title: "दिव्य प्रकाशवाहक (Master Illuminator 11)",
+          shortTitle: "मास्टर 11",
+          tagline: "उच्च-ऊर्जा दूरदर्शी • अंतर्ज्ञान और दिव्य प्रेरणा के माध्यम",
+          pastEarly: "मास्टर अंक 11 होने के कारण बचपन से ही आपके भीतर तीव्र संवेदनशीलता और गहरा अंतर्ज्ञान रहा है। आप अक्सर बिना शब्दों के ही सत्य को भांप लेते थे।",
+          pastChallenges: "अपनी तीव्र मानसिक ऊर्जा को संतुलित रखना और अपने असाधारण दृष्टिकोण पर तब भी भरोसा रखना जब दूसरे उसे समझ न पाएं।",
+          pastStrengths: "भविष्यदर्शी अंतर्ज्ञान, चुंबकीय प्रेरणा और अपने आसपास के लोगों की छिपी प्रतिभा को जागृत करने की शक्ति।",
+          futureCareer: "रचनात्मक, तकनीकी, उपचार (healing) या दूरदर्शी नेतृत्व के क्षेत्रों में आपको विशेष पहचान और बड़ी सफलता प्राप्त होगी।",
+          futureLove: "एक गहरा आध्यात्मिक और आत्मिक संबंध खिलेगा, बशर्ते आप रोजमर्रा के संवाद में स्पष्टता और सहजता बनाए रखें।",
+          tipWealth: "अपने दूरदर्शी विचारों को व्यावहारिक कार्यप्रणाली या कुशल सहयोगियों के साथ जोड़ें, ताकि आपकी प्रतिभा स्थायी आर्थिक समृद्धि में बदल सके।",
+          tipMindset: "दैनिक ग्राउंडिंग अभ्यास—प्रकृति में टहलना, प्राणायाम और डिजिटल विश्राम—आपकी उच्च मानसिक ऊर्जा को संतुलित रखेंगे।",
+          tipRelationships: "भावनात्मक उतार-चढ़ाव के समय यथार्थ से जुड़े रहें और अपनी अपेक्षाओं को सरल व स्पष्ट रूप से व्यक्त करें।",
+          luckyNums: "11, 2, 22, 29",
+          colors: "शुभ्र श्वेत और बैंगनी स्वर्ण",
+          affirmation: "मैं अपने सर्वोच्च अंतर्ज्ञान को व्यावहारिक और तेजस्वी कर्म में उतारता/उतारती हूं, जिससे मेरा और जगत का कल्याण होता है।"
+        }
+      },
+      22: {
+        en: {
+          title: "The Master Builder",
+          shortTitle: "Master 22",
+          tagline: "Practical Visionary • Architect of Monumental Legacy",
+          pastEarly: "Master Number 22 carries immense potential, which often meant feeling a quiet weight of expectation early in life. You were learning to combine soaring dreams with concrete discipline.",
+          pastChallenges: "Overcoming intimidation at the sheer scale of your own ambitions and taking steady step-by-step action.",
+          pastStrengths: "Rare fusion of cosmic vision and earthbound execution—capable of building institutions, movements, or enduring enterprises.",
+          futureCareer: "Large-scale projects, cross-industry leadership, and long-term wealth architecture enter a high-momentum phase.",
+          futureLove: "A grounded, supportive partnership becomes the cornerstone that empowers your largest life ambitions.",
+          tipWealth: "Think in 5-to-10-year horizons; build scalable systems, equity, and teams rather than trading hours solely for wages.",
+          tipMindset: "Break monumental goals into weekly milestones so you celebrate consistent progress without overwhelm.",
+          tipRelationships: "Protect sacred, device-free time with loved ones so your grand missions never overshadow daily affection.",
+          luckyNums: "22, 4, 11, 28",
+          colors: "Royal Gold & Emerald",
+          affirmation: "I unite visionary insight with disciplined execution to build a legacy of lasting value."
+        },
+        hi: {
+          title: "महा-निर्माता (Master Builder 22)",
+          shortTitle: "मास्टर 22",
+          tagline: "व्यावहारिक युगद्रष्टा • विशाल और स्थायी विरासत के निर्माता",
+          pastEarly: "मास्टर अंक 22 अपार संभावनाओं का प्रतीक है, जिसके कारण कम उम्र से ही आपने अपने भीतर बड़ी जिम्मेदारियों का अनुभव किया। आप ऊंचे सपनों को ठोस अनुशासन से जोड़ना सीख रहे थे।",
+          pastChallenges: "अपनी ही बड़ी महत्वाकांक्षाओं के विस्तार से घबराए बिना चरणबद्ध तरीके से निरंतर आगे बढ़ना।",
+          pastStrengths: "ब्रह्मांडीय दूरदृष्टि और जमीनी कार्यक्षमता का दुर्लभ संगम—जो बड़े संस्थान, उद्यम या स्थायी व्यवस्थाएं खड़ा करने में सक्षम है।",
+          futureCareer: "बड़े पैमाने के प्रोजेक्ट्स, उच्च नेतृत्व और दीर्घकालिक धन निर्माण के क्षेत्र में तीव्र प्रगति का समय आ गया है।",
+          futureLove: "एक स्थिर और सहयोगी जीवनसाथी आपके सबसे बड़े लक्ष्यों को साकार करने की आधारशिला बनेगा।",
+          tipWealth: "5 से 10 वर्षों की दीर्घकालिक योजना बनाएं; केवल समय के बदले वेतन लेने के बजाय स्केलेबल सिस्टम, इक्विटी और टीम का निर्माण करें।",
+          tipMindset: "बड़े लक्ष्यों को साप्ताहिक पड़ावों में बांटें, ताकि बिना किसी मानसिक दबाव के आप निरंतर प्रगति का आनंद ले सकें।",
+          tipRelationships: "प्रियजनों के साथ मोबाइल-मुक्त आत्मीय समय सुरक्षित रखें, ताकि आपके बड़े मिशन दैनिक स्नेह पर हावी न हों।",
+          luckyNums: "22, 4, 11, 28",
+          colors: "शाही स्वर्ण और पन्ना हरा",
+          affirmation: "मैं अपनी दूरदर्शी सूझबूझ और अनुशासित कर्म को एकजुट कर स्थायी मूल्य और समृद्धि की विरासत बनाता/बनाती हूं।"
+        }
+      },
+      33: {
+        en: {
+          title: "The Master Teacher",
+          shortTitle: "Master 33",
+          tagline: "Altruistic Catalyst • Embodied Wisdom & Creative Grace",
+          pastEarly: "Your early life cultivated deep empathy, creative sensitivity, and a natural inclination to uplift and guide others through kindness and insight.",
+          pastChallenges: "Releasing perfectionism and remembering that you do not have to carry the emotional weight of the entire world.",
+          pastStrengths: "Transformative communication, healing presence, and joyful creative leadership.",
+          futureCareer: "Mentorship, creative arts, education, wellness, and purposeful leadership bring both acclaim and sustainable prosperity.",
+          futureLove: "Unconditional warmth and joyful companionship blossom as you allow yourself to receive as deeply as you give.",
+          tipWealth: "Create scalable educational, creative, or advisory offerings that share your wisdom widely while protecting your personal energy.",
+          tipMindset: "Joy is your compass—prioritize activities that replenish your spirit before pouring into others.",
+          tipRelationships: "Maintain healthy emotional boundaries so empathy remains uplifting rather than draining.",
+          luckyNums: "33, 6, 15, 24",
+          colors: "Luminous Gold & Rose Quartz",
+          affirmation: "I radiate joy, wisdom, and abundance, uplifting my life and every soul I encounter."
+        },
+        hi: {
+          title: "परम गुरु एवं प्रेरक (Master Teacher 33)",
+          shortTitle: "मास्टर 33",
+          tagline: "निःस्वार्थ उत्प्रेरक • जीवंत विवेक और सृजनात्मक कृपा",
+          pastEarly: "आपके प्रारंभिक जीवन ने आपके भीतर गहरी सहानुभूति, रचनात्मक संवेदनशीलता और दयालुता के माध्यम से दूसरों का मार्गदर्शन करने की स्वाभाविक प्रवृत्ति विकसित की।",
+          pastChallenges: "अत्यधिक पूर्णतावाद को छोड़ना और यह याद रखना कि पूरी दुनिया का भावनात्मक बोझ अकेले उठाना आवश्यक नहीं है।",
+          pastStrengths: "परिवर्तनकारी संवाद, उपचारकारी उपस्थिति और आनंदमय रचनात्मक नेतृत्व।",
+          futureCareer: "मार्गदर्शन, रचनात्मक कला, शिक्षा, स्वास्थ्य और उद्देश्यपूर्ण नेतृत्व से आपको यश और स्थायी समृद्धि प्राप्त होगी।",
+          futureLove: "जब आप देने के साथ-साथ प्रेम स्वीकार करना भी सीखते हैं, तो जीवन में निस्वार्थ स्नेह और आनंदमय साथ खिल उठता है।",
+          tipWealth: "ऐसे शैक्षिक, रचनात्मक या परामर्श माध्यम विकसित करें जो आपकी व्यक्तिगत ऊर्जा को सुरक्षित रखते हुए आपके ज्ञान को व्यापक स्तर पर पहुंचाएं।",
+          tipMindset: "आनंद ही आपका दिशासूचक है—दूसरों की सेवा करने से पहले उन गतिविधियों को प्राथमिकता दें जो आपकी अपनी आत्मा को ऊर्जावान बनाती हैं।",
+          tipRelationships: "स्वस्थ भावनात्मक सीमाएं बनाए रखें ताकि आपकी करुणा सदैव प्रेरणादायक बनी रहे।",
+          luckyNums: "33, 6, 15, 24",
+          colors: "दीप्तिमान स्वर्ण और गुलाबी स्फटिक",
+          affirmation: "मैं आनंद, विवेक और समृद्धि का प्रसार करता/करती हूं, जिससे मेरा जीवन और हर मिलने वाली आत्मा उन्नत होती है।"
+        }
+      }
+    };
+
+    const ZODIAC_DATA = [
+      { nameEn: "Capricorn", nameHi: "मकर (Capricorn)", symbol: "♑", element: "Earth", planetEn: "Saturn", planetHi: "शनि (Saturn)", planetSym: "♄",
+        compatEn: "Taurus, Virgo, Scorpio", compatHi: "वृषभ, कन्या, वृश्चिक", start: [12, 22], end: [1, 19],
+        noteEn: "Your Earth-sign pragmatism turns celestial insight into disciplined, measurable mastery.",
+        noteHi: "आपकी पृथ्वी तत्व की व्यावहारिकता दिव्य अंतर्दृष्टि को अनुशासित और ठोस सफलता में बदलती है।" },
+      { nameEn: "Aquarius", nameHi: "कुंभ (Aquarius)", symbol: "♒", element: "Air", planetEn: "Uranus", planetHi: "अरुण / शनि", planetSym: "♅",
+        compatEn: "Gemini, Libra, Sagittarius", compatHi: "मिथुन, तुला, धनु", start: [1, 20], end: [2, 18],
+        noteEn: "Your Air-sign originality grants forward-thinking clarity and innovative breakthroughs.",
+        noteHi: "आपकी वायु तत्व की मौलिकता आपको भविष्यदर्शी स्पष्टता और नवीन उपलब्धियां प्रदान करती है।" },
+      { nameEn: "Pisces", nameHi: "मीन (Pisces)", symbol: "♓", element: "Water", planetEn: "Neptune", planetHi: "बृहस्पति / वरुण", planetSym: "♆",
+        compatEn: "Cancer, Scorpio, Taurus", compatHi: "कर्क, वृश्चिक, वृषभ", start: [2, 19], end: [3, 20],
+        noteEn: "Your Water-sign intuition attunes you to subtle synchronicities and creative flow.",
+        noteHi: "आपकी जल तत्व की अंतर्ज्ञान शक्ति आपको सूक्ष्म शुभ संकेतों और रचनात्मक प्रवाह से जोड़ती है।" },
+      { nameEn: "Aries", nameHi: "मेष (Aries)", symbol: "♈", element: "Fire", planetEn: "Mars", planetHi: "मंगल (Mars)", planetSym: "♂",
+        compatEn: "Leo, Sagittarius, Gemini", compatHi: "सिंह, धनु, मिथुन", start: [3, 21], end: [4, 19],
+        noteEn: "Your Fire-sign vitality fuels courageous action and rapid momentum.",
+        noteHi: "आपकी अग्नि तत्व की जीवनशक्ति साहसिक कर्म और तीव्र प्रगति को ऊर्जा देती है।" },
+      { nameEn: "Taurus", nameHi: "वृषभ (Taurus)", symbol: "♉", element: "Earth", planetEn: "Venus", planetHi: "शुक्र (Venus)", planetSym: "♀",
+        compatEn: "Virgo, Capricorn, Pisces", compatHi: "कन्या, मकर, मीन", start: [4, 20], end: [5, 20],
+        noteEn: "Your Earth-sign steadiness attracts lasting wealth, beauty, and sensory abundance.",
+        noteHi: "आपकी पृथ्वी तत्व की स्थिरता स्थायी धन, सौंदर्य और भौतिक समृद्धि को आकर्षित करती है।" },
+      { nameEn: "Gemini", nameHi: "मिथुन (Gemini)", symbol: "♊", element: "Air", planetEn: "Mercury", planetHi: "बुध (Mercury)", planetSym: "☿",
+        compatEn: "Libra, Aquarius, Aries", compatHi: "तुला, कुंभ, मेष", start: [5, 21], end: [6, 20],
+        noteEn: "Your Air-sign agility opens lucrative doors through networking, wit, and communication.",
+        noteHi: "आपकी वायु तत्व की बौद्धिक चपलता संवाद, संपर्क और चातुर्य से लाभ के नए द्वार खोलती है।" },
+      { nameEn: "Cancer", nameHi: "कर्क (Cancer)", symbol: "♋", element: "Water", planetEn: "Moon", planetHi: "चंद्रमा (Moon)", planetSym: "☽",
+        compatEn: "Scorpio, Pisces, Taurus", compatHi: "वृश्चिक, मीन, वृषभ", start: [6, 21], end: [7, 22],
+        noteEn: "Your Water-sign emotional depth creates magnetic trust and protective intuition.",
+        noteHi: "आपकी जल तत्व की भावनात्मक गहराई अटूट विश्वास और सुरक्षात्मक अंतर्ज्ञान प्रदान करती है।" },
+      { nameEn: "Leo", nameHi: "सिंह (Leo)", symbol: "♌", element: "Fire", planetEn: "Sun", planetHi: "सूर्य (Sun)", planetSym: "☉",
+        compatEn: "Aries, Sagittarius, Libra", compatHi: "मेष, धनु, तुला", start: [7, 23], end: [8, 22],
+        noteEn: "Your Fire-sign radiance commands natural leadership, warmth, and creative prestige.",
+        noteHi: "आपकी अग्नि तत्व की तेजस्विता स्वाभाविक नेतृत्व, आत्मविश्वास और प्रतिष्ठा प्रदान करती है।" },
+      { nameEn: "Virgo", nameHi: "कन्या (Virgo)", symbol: "♍", element: "Earth", planetEn: "Mercury", planetHi: "बुध (Mercury)", planetSym: "☿",
+        compatEn: "Taurus, Capricorn, Cancer", compatHi: "वृषभ, मकर, कर्क", start: [8, 23], end: [9, 22],
+        noteEn: "Your Earth-sign precision refines raw potential into excellence and reliable prosperity.",
+        noteHi: "आपकी पृथ्वी तत्व की सूक्ष्म दृष्टि हर प्रयास को उत्कृष्टता और विश्वसनीय समृद्धि में बदलती है।" },
+      { nameEn: "Libra", nameHi: "तुला (Libra)", symbol: "♎", element: "Air", planetEn: "Venus", planetHi: "शुक्र (Venus)", planetSym: "♀",
+        compatEn: "Gemini, Aquarius, Leo", compatHi: "मिथुन, कुंभ, सिंह", start: [9, 23], end: [10, 22],
+        noteEn: "Your Air-sign grace magnetizes harmonious partnerships and aesthetic opportunities.",
+        noteHi: "आपकी वायु तत्व की सौम्यता संतुलित साझेदारियों और कलात्मक अवसरों को आकर्षित करती है।" },
+      { nameEn: "Scorpio", nameHi: "वृश्चिक (Scorpio)", symbol: "♏", element: "Water", planetEn: "Pluto", planetHi: "मंगल / प्लूटो", planetSym: "♇",
+        compatEn: "Cancer, Pisces, Capricorn", compatHi: "कर्क, मीन, मकर", start: [10, 23], end: [11, 21],
+        noteEn: "Your Water-sign intensity fuels profound reinvention, focus, and strategic depth.",
+        noteHi: "आपकी जल तत्व की प्रबल एकाग्रता गहन नवनिर्माण और रणनीतिक सफलता को जन्म देती है।" },
+      { nameEn: "Sagittarius", nameHi: "धनु (Sagittarius)", symbol: "♐", element: "Fire", planetEn: "Jupiter", planetHi: "बृहस्पति (Jupiter)", planetSym: "♃",
+        compatEn: "Aries, Leo, Aquarius", compatHi: "मेष, सिंह, कुंभ", start: [11, 22], end: [12, 21],
+        noteEn: "Your Fire-sign optimism expands your horizons through wisdom, travel, and bold vision.",
+        noteHi: "आपकी अग्नि तत्व की आशावादी ऊर्जा ज्ञान, यात्रा और विशाल दृष्टिकोण से आपके क्षितिज का विस्तार करती है।" }
+    ];
+
+    const PERSONAL_YEAR_THEMES = {
+      1: {
+        en: { label: "New Beginnings", text: "You stand at the threshold of a brand-new 9-year cycle. Seeds planted right now in career, identity, and bold initiatives carry amplified momentum through 2027." },
+        hi: { label: "नवीन शुभारंभ", text: "आप एक नए 9-वर्षीय जीवन चक्र की दहलीज पर खड़े हैं। करियर, पहचान और साहसिक पहलों में अभी बोए गए बीज 2027 तक कई गुना फल देंगे।" }
+      },
+      2: {
+        en: { label: "Patience & Alliances", text: "After a period of rapid initiation, this cycle rewards strategic patience, key partnerships, and behind-the-scenes refinement before your next public leap." },
+        hi: { label: "धैर्य और साझेदारी", text: "तीव्र शुरुआत के बाद यह चक्र रणनीतिक धैर्य, महत्वपूर्ण साझेदारियों और पर्दे के पीछे अपनी योजनाओं को निखारने का है।" }
+      },
+      3: {
+        en: { label: "Expansion & Voice", text: "Creative expression, social visibility, and joyful momentum surge forward. Speaking your truth and sharing your work attracts unexpected doors." },
+        hi: { label: "विस्तार और अभिव्यक्ति", text: "रचनात्मक अभिव्यक्ति, सामाजिक पहचान और उत्साह में तेजी आएगी। अपने विचारों और कार्यों को दुनिया के सामने रखने से नए द्वार खुलेंगे।" }
+      },
+      4: {
+        en: { label: "Foundation & Mastery", text: "A pivotal building year. Structuring your finances, upgrading your skills, and organizing your daily systems will pay exponential dividends." },
+        hi: { label: "सुदृढ़ नींव और महारत", text: "यह निर्माण का महत्वपूर्ण वर्ष है। अपनी वित्तीय योजना, कौशल विकास और दैनिक कार्यप्रणाली को व्यवस्थित करने से भविष्य में असाधारण लाभ होगा।" }
+      },
+      5: {
+        en: { label: "Breakthrough & Freedom", text: "Dynamic shifts, travel, and liberating pivots define this horizon. Embrace calculated risks that free you from stagnant routines." },
+        hi: { label: "नवपरिवर्तन और स्वतंत्रता", text: "गतिशील बदलाव, यात्रा और बंधनों से मुक्ति इस वर्ष की पहचान हैं। स्थिर दिनचर्या से बाहर निकलकर सोच-समझकर लिए गए जोखिम सफलता दिलाएंगे।" }
+      },
+      6: {
+        en: { label: "Harmony & Prosperity", text: "Home, key relationships, and heart-aligned leadership take center stage. Stepping into stewardship brings both emotional and material abundance." },
+        hi: { label: "सामंजस्य और समृद्धि", text: "परिवार, आत्मीय संबंध और जिम्मेदारी भरा नेतृत्व केंद्र में रहेंगे। अपनों और अपने कार्य के प्रति समर्पण से भावनात्मक व आर्थिक समृद्धि मिलेगी।" }
+      },
+      7: {
+        en: { label: "Wisdom & Strategy", text: "A year of deep insight, specialization, and intuitive clarity. Stepping back from noise allows you to spot a high-value opportunity others miss." },
+        hi: { label: "विवेक और रणनीति", text: "यह गहन अंतर्दृष्टि, विशेषज्ञता और मानसिक स्पष्टता का वर्ष है। बाहरी शोर से दूर रहकर आप एक ऐसा मूल्यवान अवसर पहचानेंगे जो दूसरों से छूट जाता है।" }
+      },
+      8: {
+        en: { label: "Harvest & Authority", text: "One of the strongest manifestation cycles in numerology. Past discipline converts into career elevation, financial empowerment, and leadership." },
+        hi: { label: "सफलता और अधिकार", text: "यह अंकशास्त्र के सबसे शक्तिशाली फलीभूत होने वाले चक्रों में से एक है। आपका पुराना अनुशासन अब पदोन्नति, आर्थिक सशक्तिकरण और नेतृत्व में बदलेगा।" }
+      },
+      9: {
+        en: { label: "Completion & Rebirth", text: "A powerful culmination cycle. Releasing outdated obligations and completing lingering chapters clears the runway for an extraordinary rebirth." },
+        hi: { label: "पूर्णता और नवजन्म", text: "यह एक शक्तिशाली समापन चक्र है। पुरानी अनुपयोगी जिम्मेदारियों को पूरा कर विदा देने से एक शानदार नई शुरुआत का मार्ग प्रशस्त होगा।" }
+      }
+    };
+
+    const ORACLE_CARDS = [
+      {
+        numeral: "I", symbol: "☀️",
+        en: { title: "The Golden Sun", meaning: "Success, vitality, and unmistakable clarity are illuminating your path. Step forward with full confidence." },
+        hi: { title: "स्वर्णिम सूर्य", meaning: "सफलता, जीवनशक्ति और स्पष्टता आपके मार्ग को आलोकित कर रही है। पूर्ण आत्मविश्वास के साथ आगे बढ़ें।" }
+      },
+      {
+        numeral: "III", symbol: "🌿",
+        en: { title: "The Empress Garden", meaning: "Nurture your creative seeds with patience. Abundant growth is already taking root beneath the surface." },
+        hi: { title: "समृद्धि उपवन", meaning: "धैर्य के साथ अपने रचनात्मक प्रयासों को सींचें। सतह के नीचे समृद्धि की जड़ें पहले ही मजबूत हो चुकी हैं।" }
+      },
+      {
+        numeral: "VII", symbol: "🧭",
+        en: { title: "The Astral Compass", meaning: "A decisive direction is opening. Trust your internal compass over the noise of outside opinions." },
+        hi: { title: "दिव्य दिशासूचक", meaning: "एक निर्णायक दिशा खुल रही है। बाहरी लोगों के शोर के बजाय अपनी अंतरात्मा की आवाज पर भरोसा करें।" }
+      },
+      {
+        numeral: "X", symbol: "🎡",
+        en: { title: "Wheel of Fortune", meaning: "A fortunate turning point is in motion. Stay adaptable and ready to claim an unexpected opening." },
+        hi: { title: "भाग्य चक्र", meaning: "एक सौभाग्यशाली मोड़ गति में है। लचीले रहें और अप्रत्याशित रूप से खुलने वाले अवसर को अपनाने के लिए तैयार रहें।" }
+      },
+      {
+        numeral: "XIV", symbol: "⚗️",
+        en: { title: "Sacred Alchemy", meaning: "Past challenges are transmuting into your greatest strength. Balance discipline with gentle self-trust." },
+        hi: { title: "दिव्य रसायन", meaning: "आपके अतीत की चुनौतियां अब आपकी सबसे बड़ी शक्ति में बदल रही हैं। अनुशासन और आत्म-विश्वास का संतुलन बनाए रखें।" }
+      },
+      {
+        numeral: "XVII", symbol: "🌟",
+        en: { title: "The North Star", meaning: "Hope, inspiration, and divine timing align. The vision you hold in quiet moments is meant to be built." },
+        hi: { title: "ध्रुव तारा", meaning: "आशा, प्रेरणा और शुभ समय एक साथ आ रहे हैं। शांत क्षणों में आपने जो सपना देखा है, वह साकार होने के लिए ही बना है।" }
+      },
+      {
+        numeral: "XIX", symbol: "👑",
+        en: { title: "Sovereign Crown", meaning: "Claim your authority. When you honor your true standards, life rises to meet your expectations." },
+        hi: { title: "सामर्थ्य मुकुट", meaning: "अपने आत्मसम्मान और अधिकार को पहचानें। जब आप अपने सिद्धांतों का सम्मान करते हैं, तो जीवन आपकी अपेक्षाओं पर खरा उतरता है।" }
+      },
+      {
+        numeral: "XXI", symbol: "🌌",
+        en: { title: "The Cosmic Dance", meaning: "A major chapter reaches harmonious completion, opening the gateway to a higher level of fulfillment." },
+        hi: { title: "ब्रह्मांडीय नृत्य", meaning: "जीवन का एक महत्वपूर्ण अध्याय सुखद पूर्णता की ओर बढ़ रहा है, जो उच्चतर संतोष और सफलता का द्वार खोलेगा।" }
+      }
+    ];
+
+    /**
+     * 3. NUMEROLOGY & ASTROLOGY CALCULATION FUNCTIONS (SUPPORTS ENGLISH & HINDI DEVANAGARI)
+     */
+    function reduceNumber(num, preserveMaster = true) {
+      let current = Math.abs(parseInt(num, 10));
+      while (current > 9) {
+        if (preserveMaster && (current === 11 || current === 22 || current === 33)) {
+          return current;
+        }
+        current = String(current)
+          .split('')
+          .reduce((acc, digit) => acc + parseInt(digit, 10), 0);
+      }
+      return current === 0 ? 9 : current;
+    }
+
+    function calculateLifePath(dobString) {
+      const [yearStr, monthStr, dayStr] = dobString.split('-');
+      const year = reduceNumber(yearStr.split('').reduce((a, b) => a + parseInt(b, 10), 0), true);
+      const month = reduceNumber(parseInt(monthStr, 10), true);
+      const day = reduceNumber(parseInt(dayStr, 10), true);
+      return reduceNumber(year + month + day, true);
+    }
+
+    function calculateDestinyNumber(fullName) {
+      // Supports both Latin A-Z (Pythagorean) and Devanagari Hindi Unicode block (\u0900-\u097F)
+      const upper = fullName.toUpperCase();
+      let sum = 0;
+      let countedChars = 0;
+
+      for (let i = 0; i < upper.length; i++) {
+        const code = upper.charCodeAt(i);
+        // English A-Z
+        if (code >= 65 && code <= 90) {
+          sum += ((code - 65) % 9) + 1;
+          countedChars++;
+        }
+        // Hindi Devanagari letters & matras (excluding danda/punctuation)
+        else if (code >= 0x0904 && code <= 0x094F) {
+          sum += ((code - 0x0904) % 9) + 1;
+          countedChars++;
+        }
+      }
+
+      if (countedChars === 0) return 7;
+      return reduceNumber(sum, true);
+    }
+
+    function calculatePersonalYear(dobString, targetYear = 2026) {
+      const [, monthStr, dayStr] = dobString.split('-');
+      const month = reduceNumber(parseInt(monthStr, 10), false);
+      const day = reduceNumber(parseInt(dayStr, 10), false);
+      const yearSum = reduceNumber(String(targetYear).split('').reduce((a, b) => a + parseInt(b, 10), 0), false);
+      return reduceNumber(month + day + yearSum, false);
+    }
+
+    function getZodiacSign(dobString) {
+      const [, monthStr, dayStr] = dobString.split('-');
+      const m = parseInt(monthStr, 10);
+      const d = parseInt(dayStr, 10);
+
+      for (const z of ZODIAC_DATA) {
+        const [sm, sd] = z.start;
+        const [em, ed] = z.end;
+        if (sm > em) {
+          if ((m === sm && d >= sd) || (m === em && d <= ed)) return z;
+        } else {
+          if ((m === sm && d >= sd) || (m === em && d <= ed)) return z;
+        }
+      }
+      return ZODIAC_DATA[0];
+    }
+
+    /**
+     * 4. BILINGUAL LANGUAGE CONTROLLER & UI RENDERING
+     */
+    let currentReadingSummary = "";
+    let currentCardIndex = 0;
+
+    function setLanguage(lang, silent = false) {
+      if (lang !== 'en' && lang !== 'hi') return;
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      // Update header toggle pill appearance
+      const btnEn = document.getElementById('langBtnEn');
+      const btnHi = document.getElementById('langBtnHi');
+      const activeClasses = "px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-300 cursor-pointer bg-gradient-to-r from-amber-400 to-amber-500 text-obsidian shadow-sm";
+      const inactiveClasses = "px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-300 cursor-pointer text-slate-300 hover:text-white";
+
+      if (lang === 'en') {
+        btnEn.className = activeClasses;
+        btnHi.className = inactiveClasses;
+      } else {
+        btnHi.className = activeClasses;
+        btnEn.className = inactiveClasses;
+      }
+
+      // Translate static UI labels
+      applyStaticTranslations();
+
+      // Re-render active reading immediately if user already generated one
+      if (activeUserData) {
+        renderOracleReading(activeUserData.name, activeUserData.dob, false);
+      }
+
+      // Update active Oracle Card text in the selected language
+      populateOracleCard(currentCardIndex);
+
+      if (!silent) {
+        showToast(UI_STRINGS[lang].toastLangSwitched, "🌐");
+      }
+    }
+
+    function applyStaticTranslations() {
+      const t = UI_STRINGS[currentLang];
+      document.getElementById('brandTitle').textContent = t.brandTitle;
+      document.getElementById('brandSubtitle').textContent = t.brandSubtitle;
+      document.getElementById('headerResetText').textContent = t.headerResetText;
+      document.getElementById('heroTagBadge').textContent = t.heroTagBadge;
+      document.getElementById('heroTitle').innerHTML = t.heroTitleHTML;
+      document.getElementById('heroSubtitle').textContent = t.heroSubtitle;
+      document.getElementById('labelFullName').textContent = t.labelFullName;
+      document.getElementById('fullName').placeholder = t.placeholderFullName;
+      document.getElementById('hintFullName').textContent = t.hintFullName;
+      document.getElementById('labelBirthDate').textContent = t.labelBirthDate;
+      document.getElementById('hintBirthDate').textContent = t.hintBirthDate;
+      document.getElementById('submitBtnText').textContent = t.submitBtnText;
+      document.getElementById('samplePromptLabel').textContent = t.samplePromptLabel;
+      document.getElementById('sampleBtn1').textContent = t.sampleBtn1;
+      document.getElementById('sampleBtn2').textContent = t.sampleBtn2;
+      document.getElementById('scanHeading').textContent = t.scanHeading;
+
+      document.getElementById('soulBlueprintPrefix').textContent = t.soulBlueprintPrefix;
+      document.getElementById('pillarLabelLifePath').textContent = t.pillarLabelLifePath;
+      document.getElementById('pillarLabelDestiny').textContent = t.pillarLabelDestiny;
+      document.getElementById('pillarLabelPlanet').textContent = t.pillarLabelPlanet;
+      document.getElementById('presentAuraTitle').textContent = t.presentAuraTitle;
+      document.getElementById('shareBtnText').textContent = t.shareBtnText;
+
+      document.getElementById('tabLabelPast').textContent = t.tabLabelPast;
+      document.getElementById('tabLabelFuture').textContent = t.tabLabelFuture;
+      document.getElementById('tabLabelBlueprint').textContent = t.tabLabelBlueprint;
+      document.getElementById('tabLabelCosmic').textContent = t.tabLabelCosmic;
+
+      document.getElementById('headingPast').textContent = t.headingPast;
+      document.getElementById('subPast').textContent = t.subPast;
+      document.getElementById('titlePastEarly').textContent = t.titlePastEarly;
+      document.getElementById('titlePastChallenges').textContent = t.titlePastChallenges;
+      document.getElementById('titlePastStrengths').textContent = t.titlePastStrengths;
+
+      document.getElementById('headingFuture').textContent = t.headingFuture;
+      document.getElementById('subFuture').textContent = t.subFuture;
+      document.getElementById('titleFutureCycle').textContent = t.titleFutureCycle;
+      document.getElementById('titleFutureCareer').textContent = t.titleFutureCareer;
+      document.getElementById('titleFutureLove').textContent = t.titleFutureLove;
+
+      document.getElementById('headingBlueprint').textContent = t.headingBlueprint;
+      document.getElementById('subBlueprint').textContent = t.subBlueprint;
+      document.getElementById('titleTipWealth').textContent = t.titleTipWealth;
+      document.getElementById('titleTipMindset').textContent = t.titleTipMindset;
+      document.getElementById('titleTipRelationships').textContent = t.titleTipRelationships;
+
+      document.getElementById('headingCosmic').textContent = t.headingCosmic;
+      document.getElementById('subCosmic').textContent = t.subCosmic;
+      document.getElementById('labelLuckyNumbers').textContent = t.labelLuckyNumbers;
+      document.getElementById('labelPowerColors').textContent = t.labelPowerColors;
+      document.getElementById('labelCompatible').textContent = t.labelCompatible;
+      document.getElementById('labelAffirmation').textContent = t.labelAffirmation;
+
+      document.getElementById('oracleBonusBadge').textContent = t.oracleBonusBadge;
+      document.getElementById('oracleCardHeading').textContent = t.oracleCardHeading;
+      document.getElementById('oracleCardSub').textContent = t.oracleCardSub;
+      document.getElementById('cardBackTapText').textContent = t.cardBackTapText;
+      document.getElementById('cardBackSubText').textContent = t.cardBackSubText;
+      document.getElementById('cardArcanaLabel').textContent = t.cardArcanaLabel;
+      document.getElementById('cardFrontTapHint').textContent = t.cardFrontTapHint;
+      document.getElementById('drawAnotherBtn').textContent = t.drawAnotherBtn;
+      document.getElementById('footerDisclaimer').innerHTML = t.footerDisclaimerHTML;
+    }
+
+    function showToast(msg, icon = "✨") {
+      const toast = document.getElementById('toastNotification');
+      document.getElementById('toastMessage').textContent = msg;
+      document.getElementById('toastIcon').textContent = icon;
+      toast.classList.remove('translate-x-[150%]');
+      setTimeout(() => {
+        toast.classList.add('translate-x-[150%]');
+      }, 3000);
+    }
+
+    function fillSampleProfile(profileNum) {
+      if (profileNum === 1) {
+        document.getElementById('fullName').value = currentLang === 'hi' ? 'माया लिन' : 'Maya Lin';
+        document.getElementById('birthDate').value = '1996-11-11';
+      } else {
+        document.getElementById('fullName').value = currentLang === 'hi' ? 'आरव शर्मा' : 'Aarav Sharma';
+        document.getElementById('birthDate').value = '1993-08-19';
+      }
+      document.getElementById('formError').classList.add('hidden');
+    }
+
+    document.getElementById('oracleForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nameInput = document.getElementById('fullName').value.trim();
+      const dobInput = document.getElementById('birthDate').value;
+      const errorBox = document.getElementById('formError');
+      const errorText = document.getElementById('formErrorText');
+      const t = UI_STRINGS[currentLang];
+
+      // Allow English letters or Hindi Devanagari characters
+      const hasValidChars = /[a-zA-Z\u0900-\u097F]/.test(nameInput);
+      if (nameInput.length < 2 || !hasValidChars) {
+        errorText.textContent = t.errInvalidName;
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      if (!dobInput) {
+        errorText.textContent = t.errInvalidDob;
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      activeUserData = { name: nameInput, dob: dobInput };
+      startMysticalScan(nameInput, dobInput);
+    });
+
+    function startMysticalScan(name, dob) {
+      const inputSec = document.getElementById('inputSection');
+      const scanSec = document.getElementById('scanningSection');
+      const progressBar = document.getElementById('scanProgressBar');
+      const statusText = document.getElementById('scanStatusText');
+      const scanGlyph = document.getElementById('scanGlyph');
+      const t = UI_STRINGS[currentLang];
+
+      inputSec.classList.add('hidden');
+      scanSec.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      const glyphs = ["♈", "🔢", "🌌", "✨"];
+      const pcts = [25, 55, 85, 100];
+
+      let stepIdx = 0;
+      progressBar.style.width = "8%";
+      statusText.textContent = t.scanSteps[0];
+
+      const interval = setInterval(() => {
+        const activeSteps = UI_STRINGS[currentLang].scanSteps;
+        if (stepIdx < activeSteps.length) {
+          progressBar.style.width = pcts[stepIdx] + "%";
+          statusText.textContent = activeSteps[stepIdx];
+          scanGlyph.textContent = glyphs[stepIdx];
+          stepIdx++;
+        } else {
+          clearInterval(interval);
+          setTimeout(() => {
+            renderOracleReading(name, dob, true);
+            scanSec.classList.add('hidden');
+            document.getElementById('resultsSection').classList.remove('hidden');
+            document.getElementById('headerResetBtn').classList.remove('hidden');
+          }, 320);
+        }
+      }, 450);
+    }
+
+    function renderOracleReading(name, dob, resetCardAndTab = true) {
+      const lang = currentLang;
+      const t = UI_STRINGS[lang];
+
+      const lifePath = calculateLifePath(dob);
+      const destinyNum = calculateDestinyNumber(name);
+      const personalYear = calculatePersonalYear(dob, 2026);
+      const zodiac = getZodiacSign(dob);
+
+      const lpObj = (LIFE_PATH_DATA[lifePath] || LIFE_PATH_DATA[7])[lang];
+      const destObj = (LIFE_PATH_DATA[destinyNum] || LIFE_PATH_DATA[3])[lang];
+      const pyObj = (PERSONAL_YEAR_THEMES[personalYear] || PERSONAL_YEAR_THEMES[1])[lang];
+
+      const elementIcons = { Fire: "🔥", Earth: "🌿", Air: "🌬️", Water: "🌊" };
+      const zodiacName = lang === 'hi' ? zodiac.nameHi : zodiac.nameEn;
+      const planetName = lang === 'hi' ? zodiac.planetHi : zodiac.planetEn;
+      const elementLabel = t.elementNames[zodiac.element];
+      const compatSigns = lang === 'hi' ? zodiac.compatHi : zodiac.compatEn;
+      const zodiacNote = lang === 'hi' ? zodiac.noteHi : zodiac.noteEn;
+
+      // Header Identity & Badges
+      document.getElementById('displayUserName').textContent = name;
+      document.getElementById('badgeZodiac').textContent = `${zodiac.symbol} ${zodiacName}`;
+      document.getElementById('badgeElement').textContent = `${elementIcons[zodiac.element]} ${elementLabel}`;
+      document.getElementById('badgePersonalYear').textContent = `${t.personalYearPrefix} ${personalYear}`;
+
+      document.getElementById('displayArchetypeTagline').textContent = lang === 'hi'
+        ? `${lpObj.title} • ${planetName} एवं भाग्यांक ${destinyNum} द्वारा निर्देशित`
+        : `${lpObj.title} • Guided by ${planetName} & Destiny Number ${destinyNum}`;
+
+      // 3 Pillar Cards
+      document.getElementById('statLifePath').textContent = lifePath;
+      document.getElementById('statLifePathLabel').textContent = lpObj.shortTitle;
+      document.getElementById('statDestinyNum').textContent = destinyNum;
+      document.getElementById('statDestinyLabel').textContent = destObj.shortTitle;
+      document.getElementById('statPlanetSymbol').textContent = zodiac.planetSym;
+      document.getElementById('statPlanetName').textContent = planetName;
+
+      // Present Energy Summary
+      document.getElementById('presentEnergySummary').textContent = lang === 'hi'
+        ? `इस समय आपकी ${zodiacName} (${elementLabel}) की ऊर्जा, मूलांक ${lifePath} (${lpObj.shortTitle}) और भाग्यांक ${destinyNum} (${destObj.shortTitle}) के साथ सामंजस्य बना रही है। ${zodiacNote} वर्तमान में आप व्यक्तिगत वर्ष ${personalYear} (${pyObj.label}) के प्रभाव में हैं।`
+        : `Right now, your ${zodiacName} (${elementLabel}) aura combines with Life Path ${lifePath} (${lpObj.shortTitle}) and Destiny ${destinyNum} (${destObj.shortTitle}). ${zodiacNote} You are currently navigating Personal Year ${personalYear} (${pyObj.label}).`;
+
+      // Tab 1: Echoes of the Past
+      document.getElementById('pastEarlyLife').textContent = lpObj.pastEarly;
+      document.getElementById('pastChallenges').textContent = lpObj.pastChallenges;
+      document.getElementById('pastStrengths').textContent = lang === 'hi'
+        ? `${lpObj.pastStrengths} इसके अतिरिक्त, आपके नाम के भाग्यांक (${destinyNum}) ने आपको '${destObj.shortTitle}' के स्वाभाविक गुण भी प्रदान किए हैं।`
+        : `${lpObj.pastStrengths} Additionally, your name vibration (${destinyNum}) gifted you natural tendencies of ${destObj.shortTitle}.`;
+
+      // Tab 2: Future Horizon
+      document.getElementById('futureCycleBadge').textContent = `${t.yearBadgePrefix} ${personalYear}: ${pyObj.label}`;
+      document.getElementById('futureOverview').textContent = pyObj.text;
+      document.getElementById('futureCareer').textContent = lpObj.futureCareer;
+      document.getElementById('futureLove').textContent = lpObj.futureLove;
+
+      // Tab 3: Blueprint to Secure Your Future
+      document.getElementById('tipWealth').textContent = lpObj.tipWealth;
+      document.getElementById('tipMindset').textContent = lpObj.tipMindset;
+      document.getElementById('tipRelationships').textContent = lpObj.tipRelationships;
+
+      // Tab 4: Cosmic Alignment
+      document.getElementById('cosmicLuckyNumbers').textContent = lpObj.luckyNums;
+      document.getElementById('cosmicPowerColors').textContent = lpObj.colors;
+      document.getElementById('cosmicCompatible').textContent = compatSigns;
+      document.getElementById('cosmicAffirmation').textContent = `"${lpObj.affirmation}"`;
+
+      if (resetCardAndTab) {
+        currentCardIndex = (lifePath + destinyNum + personalYear) % ORACLE_CARDS.length;
+        document.getElementById('oracleCardInner').classList.remove('rotate-y-180');
+        switchTab('past');
+      }
+      populateOracleCard(currentCardIndex);
+
+      // Build formatted share text in the active language
+      if (lang === 'hi') {
+        currentReadingSummary = [
+          `✨ एथेरिस (AETHERIS) दिव्य फलादेश — ${name} ✨`,
+          `राशि: ${zodiacName} (${elementLabel} • स्वामी ग्रह: ${planetName})`,
+          `मूलांक ${lifePath}: ${lpObj.title} | भाग्यांक ${destinyNum}: ${destObj.title}`,
+          `2026 व्यक्तिगत वर्ष ${personalYear}: ${pyObj.label}`,
+          `---`,
+          `🕰️ अतीत की शक्ति: ${lpObj.pastStrengths}`,
+          `🔭 भविष्य क्षितिज: ${pyObj.text}`,
+          `🛡️ भविष्य सुरक्षा सूत्र: ${lpObj.tipWealth}`,
+          `🌟 दैनिक संकल्प मंत्र: "${lpObj.affirmation}"`
+        ].join('\n');
+      } else {
+        currentReadingSummary = [
+          `✨ AETHERIS CELESTIAL READING FOR ${name.toUpperCase()} ✨`,
+          `Zodiac: ${zodiacName} (${elementLabel} • Ruled by ${planetName})`,
+          `Life Path ${lifePath}: ${lpObj.title} | Destiny Number ${destinyNum}: ${destObj.title}`,
+          `2026 Personal Year ${personalYear}: ${pyObj.label}`,
+          `---`,
+          `🕰️ PAST ECHO: ${lpObj.pastStrengths}`,
+          `🔭 FUTURE HORIZON: ${pyObj.text}`,
+          `🛡️ KEY TO SECURE FUTURE: ${lpObj.tipWealth}`,
+          `🌟 AFFIRMATION: "${lpObj.affirmation}"`
+        ].join('\n');
+      }
+    }
+
+    function switchTab(tabKey) {
+      const tabs = ['past', 'future', 'blueprint', 'cosmic'];
+      tabs.forEach(t => {
+        const btn = document.getElementById(`tab-${t}`);
+        const panel = document.getElementById(`panel-${t}`);
+        if (t === tabKey) {
+          btn.setAttribute('aria-selected', 'true');
+          btn.className = "tab-btn active-tab flex-1 min-w-[145px] py-3.5 px-4 rounded-2xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2 border cursor-pointer bg-amber-400/20 border-amber-400/60 text-amber-200 shadow-lg shadow-amber-500/10";
+          panel.classList.remove('hidden');
+        } else {
+          btn.setAttribute('aria-selected', 'false');
+          btn.className = "tab-btn flex-1 min-w-[145px] py-3.5 px-4 rounded-2xl font-medium text-xs sm:text-sm transition flex items-center justify-center gap-2 border cursor-pointer bg-white/5 border-white/10 text-slate-300 hover:bg-white/10";
+          panel.classList.add('hidden');
+        }
+      });
+    }
+
+    function populateOracleCard(idx) {
+      const card = ORACLE_CARDS[idx];
+      const localized = card[currentLang];
+      document.getElementById('cardNumeral').textContent = card.numeral;
+      document.getElementById('cardSymbol').textContent = card.symbol;
+      document.getElementById('cardTitle').textContent = localized.title;
+      document.getElementById('cardMeaning').textContent = localized.meaning;
+    }
+
+    function toggleOracleCard() {
+      const cardInner = document.getElementById('oracleCardInner');
+      if (cardInner.classList.contains('rotate-y-180')) {
+        // Flip back and cycle next card
+        cardInner.classList.remove('rotate-y-180');
+        setTimeout(() => {
+          currentCardIndex = (currentCardIndex + 1) % ORACLE_CARDS.length;
+          populateOracleCard(currentCardIndex);
+        }, 350);
+      } else {
+        cardInner.classList.add('rotate-y-180');
+      }
+    }
+
+    function drawNewOracleCard() {
+      const cardInner = document.getElementById('oracleCardInner');
+      cardInner.classList.remove('rotate-y-180');
+      setTimeout(() => {
+        let nextIdx = Math.floor(Math.random() * ORACLE_CARDS.length);
+        if (nextIdx === currentCardIndex) {
+          nextIdx = (nextIdx + 1) % ORACLE_CARDS.length;
+        }
+        currentCardIndex = nextIdx;
+        populateOracleCard(currentCardIndex);
+        cardInner.classList.add('rotate-y-180');
+      }, 300);
+    }
+
+    function copyReadingToClipboard() {
+      if (!currentReadingSummary) return;
+      const t = UI_STRINGS[currentLang];
+      try {
+        const tempArea = document.createElement('textarea');
+        tempArea.value = currentReadingSummary;
+        tempArea.style.position = 'fixed';
+        tempArea.style.opacity = '0';
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempArea);
+        showToast(t.toastCopied, "📜");
+      } catch (err) {
+        showToast(t.toastCopyFail, "⚠️");
+      }
+    }
+
+    function resetToHome() {
+      activeUserData = null;
+      document.getElementById('resultsSection').classList.add('hidden');
+      document.getElementById('scanningSection').classList.add('hidden');
+      document.getElementById('headerResetBtn').classList.add('hidden');
+      document.getElementById('inputSection').classList.remove('hidden');
+      document.getElementById('scanProgressBar').style.width = '0%';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
